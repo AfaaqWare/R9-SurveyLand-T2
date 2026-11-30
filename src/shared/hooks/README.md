@@ -1,1 +1,1 @@
-React hooks reused across features.
+React hooks reused across modules.

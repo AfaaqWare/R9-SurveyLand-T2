@@ -1,1 +1,1 @@
-Guest feature helpers (formatting, filtering, mapping).
+Guest module helpers (formatting, filtering, mapping).

@@ -57,13 +57,13 @@ src/
 │   ├── icons/icons.tsx         # Re-exported icon components
 │   └── images/images.tsx       # Re-exported image assets
 ├── config/                     # App configuration (env, performance)
-├── core/                       # Cross-feature app building blocks
+├── core/                       # Cross-module app building blocks
 │   └── ui-states/              # Loading, empty, error, not-found states
 ├── i18n/                       # Locale resolution (cookie-based) and actions
 ├── lib/
 │   └── utils.ts                # `cn()` class-merge helper
 ├── messages/                   # Translation catalogs (ar.json, en.json)
-├── modules/                    # One folder per feature (API, components, hooks, types)
+├── modules/                    # One folder per module (API, components, hooks, types)
 ├── providers/                  # App-wide providers
 ├── shared/
 │   ├── components/
@@ -130,9 +130,9 @@ The app is set up for right-to-left layouts:
 
 To add a second locale later, move `lang`/`dir` to a per-locale layout and switch the provider's `direction` accordingly.
 
-## Feature modules
+## Modules
 
-Create one folder per feature under `src/modules/`. Each module can own its API calls, components, hooks, types, and utilities, keeping feature code isolated from shared code.
+Each folder under `src/modules/` is a self-contained piece of the app, such as `dashboard`, `responses`, or `auth`. A module can own its API calls, components, hooks, types, and utilities, keeping that piece isolated from the rest of the app.
 
 ## Notes
 

@@ -1,1 +1,1 @@
-Auth feature hooks (session, login/logout, form state).
+Auth module hooks (session, login/logout, form state).

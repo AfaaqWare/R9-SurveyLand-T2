@@ -1,1 +1,1 @@
-Guest feature TypeScript types (property, listing, search filters).
+Guest module TypeScript types (property, listing, search filters).

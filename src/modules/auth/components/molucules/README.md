@@ -1,1 +1,1 @@
-Auth feature molecules: small compositions of atoms (form fields, social login group).
+Auth module molecules: small compositions of atoms (form fields, social login group).

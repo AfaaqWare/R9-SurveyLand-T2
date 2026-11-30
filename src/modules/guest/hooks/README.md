@@ -1,1 +1,1 @@
-Guest feature hooks (listing filters, pagination, data fetching).
+Guest module hooks (listing filters, pagination, data fetching).

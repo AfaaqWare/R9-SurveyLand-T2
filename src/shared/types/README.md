@@ -1,1 +1,1 @@
-TypeScript types and interfaces shared across features.
+TypeScript types and interfaces shared across modules.

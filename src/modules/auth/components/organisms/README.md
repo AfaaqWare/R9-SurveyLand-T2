@@ -1,1 +1,1 @@
-Auth feature organisms: larger compositions (sign-in form, sign-up form).
+Auth module organisms: larger compositions (sign-in form, sign-up form).

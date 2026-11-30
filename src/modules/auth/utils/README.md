@@ -1,1 +1,1 @@
-Auth feature helpers (token handling, validation).
+Auth module helpers (token handling, validation).

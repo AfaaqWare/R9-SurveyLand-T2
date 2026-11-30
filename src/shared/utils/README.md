@@ -1,1 +1,1 @@
-Framework-agnostic utilities shared across features.
+Framework-agnostic utilities shared across modules.

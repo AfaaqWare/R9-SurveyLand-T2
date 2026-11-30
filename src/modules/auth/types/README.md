@@ -1,1 +1,1 @@
-Auth feature TypeScript types (user, session, credentials).
+Auth module TypeScript types (user, session, credentials).
