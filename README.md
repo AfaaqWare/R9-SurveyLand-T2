@@ -112,13 +112,9 @@ Components are written to `src/shared/components/ui/`. For example, `button` and
 
 Color, radius, sidebar, chart, and project design tokens live in `src/styles/variables.css`. They are exposed to Tailwind through `@theme inline`, and `src/app/globals.css` only contains the Tailwind imports, base styles, and `ds-*` utilities. The main font family is **Cairo** (loaded with `next/font` and all variable weights).
 
-### Dark mode
+### Light only
 
-Dark mode is **class-based**. Toggle it by adding the `dark` class to the `<html>` element:
-
-```tsx
-<html className="dark">
-```
+The app is **light-only**. There are no dark-mode tokens or toggle, and `color-scheme: light` is set on `<html>` so native controls and scrollbars stay light regardless of the OS preference. shadcn's `dark:` utilities remain in the generated primitives but never activate because the `.dark` class is never applied.
 
 ### RTL
 

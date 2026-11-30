@@ -3,6 +3,8 @@
 @import "shadcn/tailwind.css";
 @import "../styles/variables.css";
 
+/* Light-only theme. shadcn's `dark:` utilities stay inert because the `.dark`
+   class is never applied, and the OS color scheme is ignored. */
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
@@ -10,6 +12,7 @@
     @apply border-border outline-ring/50;
   }
   html {
+    color-scheme: light;
     @apply font-sans;
   }
   body {
