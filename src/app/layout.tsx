@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale, getMessages } from "next-intl/server";
 import { DirectionProvider } from "@/shared/components/ui/direction";
 import "./globals.css";
 
@@ -18,15 +20,25 @@ export const metadata: Metadata = {
   description: "A real estate platform that connects property seekers with property owners and real estate agents",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+// The locale is read from a cookie so a single URL can be served in Arabic or
+// English. Allow the root layout to block prerendering to resolve it.
+export const instant = false;
+
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const locale = await getLocale();
+  const messages = await getMessages();
+  const direction = locale === "ar" ? "rtl" : "ltr";
+
   return (
     <html
-      lang="ar"
-      dir="rtl"
+      lang={locale}
+      dir={direction}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <DirectionProvider direction="rtl">{children}</DirectionProvider>
+        <NextIntlClientProvider locale={locale} messages={messages}>
+          <DirectionProvider direction={direction}>{children}</DirectionProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

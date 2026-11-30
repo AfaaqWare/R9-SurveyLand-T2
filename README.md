@@ -17,6 +17,8 @@ Built with the Next.js App Router, Tailwind CSS v4, and shadcn/ui (Base UI), wit
 | Variants | `class-variance-authority` |
 | Class merging | [`cn`](https://www.npmjs.com/package/cn) |
 | Animation | `tw-animate-css` |
+| Illustrations | [`@lottiefiles/react-lottie-player`](https://github.com/LottieFiles/lottie-react) |
+| Internationalization | [`next-intl`](https://next-intl.dev) (Arabic default, English) |
 
 ## Requirements
 
@@ -46,16 +48,23 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. The page ho
 ```
 src/
 ├── app/                        # App Router: routes, layout, global styles
-│   ├── layout.tsx              # Root layout (fonts, RTL DirectionProvider, metadata)
-│   ├── page.tsx                # Home route
+│   ├── (auth)/                 # Auth routes (signin, signup)
+│   ├── (guest)/                # Public routes (home, listings)
+│   ├── layout.tsx              # Root layout (fonts, locale, RTL, providers)
 │   ├── globals.css             # Tailwind entry + shadcn theme tokens
 │   └── favicon.ico
 ├── assets/                     # Shared static assets
 │   ├── icons/icons.tsx         # Re-exported icon components
 │   └── images/images.tsx       # Re-exported image assets
+├── config/                     # App configuration (env, performance)
+├── core/                       # Cross-feature app building blocks
+│   └── ui-states/              # Loading, empty, error, not-found states
+├── i18n/                       # Locale resolution (cookie-based) and actions
 ├── lib/
 │   └── utils.ts                # `cn()` class-merge helper
+├── messages/                   # Translation catalogs (ar.json, en.json)
 ├── modules/                    # One folder per feature (API, components, hooks, types)
+├── providers/                  # App-wide providers
 ├── shared/
 │   ├── components/
 │   │   ├── ui/                 # shadcn/ui primitives (button, direction, ...)
@@ -71,6 +80,15 @@ src/
 ```
 
 Imports use the `@/*` alias, which resolves to `src/*` (configured in `tsconfig.json`).
+
+## Internationalization
+
+The app supports Arabic (default) and English through `next-intl`:
+
+- Catalogs live in `src/messages/` (`ar.json`, `en.json`).
+- The active locale is stored in the `locale` cookie and resolved in `src/i18n/request.ts`.
+- `setLocale(locale)` in `src/i18n/actions.ts` (a server action) switches the language.
+- `<html lang>` and `dir` follow the active locale; Arabic renders RTL.
 
 ## UI and theming
 
