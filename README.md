@@ -51,7 +51,7 @@ src/
 │   ├── (auth)/                 # Auth routes (signin, signup)
 │   ├── (guest)/                # Public routes (home, listings)
 │   ├── layout.tsx              # Root layout (fonts, locale, RTL, providers)
-│   ├── globals.css             # Tailwind entry + shadcn theme tokens
+│   ├── globals.css             # Tailwind entry + base styles + ds-* utilities
 │   └── favicon.ico
 ├── assets/                     # Shared static assets
 │   ├── icons/icons.tsx         # Re-exported icon components
@@ -76,7 +76,7 @@ src/
 │   ├── types/                  # Shared TypeScript types
 │   └── utils/                  # Shared utilities
 └── styles/
-    └── variables.css           # Project design tokens (placeholder)
+    └── variables.css           # Design tokens + shadcn theme bridge
 ```
 
 Imports use the `@/*` alias, which resolves to `src/*` (configured in `tsconfig.json`).
@@ -110,7 +110,7 @@ Components are written to `src/shared/components/ui/`. For example, `button` and
 
 ### Theme tokens
 
-Color, radius, sidebar, and chart tokens live in `src/app/globals.css` as CSS variables under `:root` and `.dark`, and are exposed to Tailwind through `@theme inline`. Project-specific design tokens belong in `src/styles/variables.css`.
+Color, radius, sidebar, chart, and project design tokens live in `src/styles/variables.css`. They are exposed to Tailwind through `@theme inline`, and `src/app/globals.css` only contains the Tailwind imports, base styles, and `ds-*` utilities. The main font family is **Cairo** (loaded with `next/font` and all variable weights).
 
 ### Dark mode
 
