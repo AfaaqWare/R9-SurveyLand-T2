@@ -11,27 +11,31 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   html {
     color-scheme: light;
     @apply font-sans;
   }
-  body {
-    @apply bg-background text-foreground;
-  }
+
+
 }
 
 /* ========== @utility tokens (variant-capable) ========== */
 @layer utilities {
+
   /* ================= Brand ================= */
   .ds-bg-primary {
     background-color: var(--color-primary);
   }
+
   .ds-primary-300 {
     background-color: var(--color-primary-300);
   }
+
   .ds-bg-primary-600 {
     background-color: var(--color-primary-600);
   }
+
   .ds-bg-secondary {
     background-color: var(--color-secondary);
   }
@@ -40,27 +44,35 @@
   .ds-bg {
     background-color: var(--color-bg);
   }
+
   .ds-bg-secondary-alt {
     background-color: var(--color-text-secondary);
   }
+
   .ds-bg-card {
     background-color: var(--color-bg-card);
   }
+
   .ds-bg-form {
     background-color: var(--color-form);
   }
+
   .ds-bg-survey-form {
     background-color: var(--color-bg-survyForm);
   }
+
   .ds-bg-disabled {
     background-color: var(--color-bg-disabled);
   }
+
   .ds-bg-table {
     background-color: var(--color-bg-table);
   }
+
   .ds-bg-primary-200 {
     background-color: var(--color-primary-200);
   }
+
   .ds-bg-primary-300 {
     background-color: var(--color-primary-300);
   }
@@ -69,12 +81,15 @@
   .ds-bg-success {
     background-color: var(--color-success);
   }
+
   .ds-bg-success-soft {
     background-color: var(--color-success-bg);
   }
+
   .ds-bg-danger-soft {
     background-color: var(--color-danger-bg);
   }
+
   .ds-bg-role-soft {
     background-color: var(--color-role-bg);
   }
@@ -83,36 +98,47 @@
   .ds-bg-stats-teal {
     background-color: var(--color-stats-teal);
   }
+
   .ds-bg-stats-teal-soft {
     background-color: var(--color-stats-teal-bg);
   }
+
   .ds-bg-stats-orange {
     background-color: var(--color-stats-orange);
   }
+
   .ds-bg-stats-orange-soft {
     background-color: var(--color-stats-orange-bg);
   }
+
   .ds-bg-stats-green {
     background-color: var(--color-stats-green);
   }
+
   .ds-bg-stats-green-soft {
     background-color: var(--color-stats-green-bg);
   }
+
   .ds-bg-stats-purple {
     background-color: var(--color-stats-purple);
   }
+
   .ds-bg-stats-purple-soft {
     background-color: var(--color-stats-purple-bg);
   }
+
   .ds-bg-stats-blue {
     background-color: var(--color-stats-blue);
   }
+
   .ds-bg-stats-blue-soft {
     background-color: var(--color-stats-blue-bg);
   }
+
   .ds-bg-stats-gray {
     background-color: var(--color-stats-gray);
   }
+
   .ds-bg-stats-gray-soft {
     background-color: var(--color-stats-gray-bg);
   }
@@ -121,9 +147,11 @@
   .ds-bg-status-draft {
     background-color: var(--color-status-draft);
   }
+
   .ds-bg-status-published {
     background-color: var(--color-status-published);
   }
+
   .ds-bg-status-closed {
     background-color: var(--color-status-closed);
   }
@@ -132,36 +160,47 @@
   .ds-text-primary {
     color: var(--color-text-primary);
   }
+
   .ds-text-secondary {
     color: var(--color-text-secondary);
   }
+
   .ds-text-disabled {
     color: var(--color-text-disabled);
   }
+
   .ds-text-faqcard {
     color: var(--color-text-faqcard);
   }
+
   .ds-text-dash {
     color: var(--color-text-dash);
   }
+
   .ds-text-dash-secondary {
     color: var(--color-text-dash-secondary);
   }
+
   .ds-text-panel {
     color: var(--color-text-panel);
   }
+
   .ds-text-primary-brand {
     color: var(--color-primary);
   }
+
   .ds-text-secondary-brand {
     color: var(--color-secondary);
   }
+
   .ds-text-success {
     color: var(--color-success);
   }
+
   .ds-text-error {
     color: var(--color-error);
   }
+
   .ds-text-role {
     color: var(--color-role);
   }
@@ -170,24 +209,31 @@
   .ds-border {
     border-color: var(--border-color);
   }
+
   .ds-border-alt {
     border-color: var(--border-color-alt);
   }
+
   .ds-border-card {
     border-color: var(--border-color-card);
   }
+
   .ds-border-muted {
     border-color: var(--border-color-muted);
   }
+
   .ds-border-focus {
     border-color: var(--border-color-focus);
   }
+
   .ds-border-primary {
     border-color: var(--color-primary);
   }
+
   .ds-border-secondary {
     border-color: var(--color-secondary);
   }
+
   .ds-border-error {
     border-color: var(--color-error);
   }
@@ -196,15 +242,19 @@
   .ds-shadow-sm {
     box-shadow: var(--shadow-sm);
   }
+
   .ds-shadow-md {
     box-shadow: var(--shadow-md);
   }
+
   .ds-shadow-lg {
     box-shadow: var(--shadow-lg);
   }
+
   .ds-shadow-card {
     box-shadow: var(--shadow-card);
   }
+
   .ds-shadow-faq-card {
     box-shadow: var(--shadow-faq-card);
   }
@@ -214,14 +264,52 @@
     outline: var(--focus-ring-width) solid var(--focus-ring-color);
     outline-offset: 2px;
   }
+
   .ds-transition {
     transition-property: color, background-color, border-color, box-shadow, opacity, transform;
     transition-duration: var(--motion-normal);
     transition-timing-function: var(--ease-out);
   }
+
   .ds-transition-fast {
     transition-property: color, background-color, border-color, box-shadow, opacity, transform;
     transition-duration: var(--motion-fast);
     transition-timing-function: var(--ease-out);
   }
+}
+
+
+/* Container */
+@utility container {
+  margin-inline: auto;
+  padding: 48px 20px;
+  max-width: 100%;
+
+  @media (min-width: 992px) {
+    max-width: 962px;
+  }
+
+  @media (min-width: 1200px) {
+    max-width: 1200px;
+  }
+
+  @media (min-width: 1400px) {
+    max-width: 1400px;
+  }
+}
+
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee var(--duration, 30s) linear infinite;
+  will-change: transform;
 }
