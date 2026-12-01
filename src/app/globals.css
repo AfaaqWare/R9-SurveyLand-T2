@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "../styles/variables.css";
+@import "../design-system/variables.css";
 
 /* Light-only theme. shadcn's `dark:` utilities stay inert because the `.dark`
    class is never applied, and the OS color scheme is ignored. */

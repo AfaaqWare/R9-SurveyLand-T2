@@ -3,11 +3,11 @@
 /* -------------------------------------------------- */
 
 /*
- * Expose the design tokens to Tailwind's utility engine.
- * Utilities point at the tokens (e.g. `bg-primary` -> `var(--primary)`),
- * while the design-token declarations in `:root` below are the source of truth.
- * Keep the `@layer theme` block after this one so the token values win the
- * cascade over the bridge declarations Tailwind emits.
+ * 1) Tailwind bridge (build time)
+ * Tells Tailwind which color names exist, so it can create classes like
+ * `bg-primary`, `text-foreground`, and `border-border`.
+ * The real color values are set in the `:root` bridge at the bottom of this file.
+ * Keep this block above `@layer theme` so the real values win.
  */
 @theme inline {
   /* Typography */
@@ -15,7 +15,7 @@
   --font-heading: var(--font-cairo), sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
-  /* shadcn/ui color bridge */
+  /* Color names Tailwind can use */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -24,8 +24,10 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--color-primary-hover);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--color-secondary-hover);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
@@ -67,20 +69,44 @@
 
 @layer theme {
   :root {
-    /* buttons */
-    --button-form-width: 480px;
-    --button-form-height: 40px;
+    /* ================= Color Palette ================= */
+    /* Blue */
+    --blue-light: #eaecef;
+    --blue-light-hover: #e0e2e7;
+    --blue-light-active: #bfc3cd;
+    --blue-normal: #2f3f5d;
+    --blue-normal-hover: #2a3954;
+    --blue-normal-active: #26324a;
+    --blue-dark: #232f46;
+    --blue-dark-hover: #1c2638;
+    --blue-dark-active: #151c2a;
+    --blue-darker: #101621;
+
+    /* Gold */
+    --gold-light: #f8f6f0;
+    --gold-light-hover: #f5f2e8;
+    --gold-light-active: #e9e3d0;
+    --gold-normal: #b9a666;
+    --gold-normal-hover: #a7955c;
+    --gold-normal-active: #948552;
+    --gold-dark: #8b7d4d;
+    --gold-dark-hover: #6f643d;
+    --gold-dark-active: #534b2e;
+    --gold-darker: #413a24;
+
 
     /* Brand Colors */
-    --color-primary: #00b7c1;
-    --color-primary-200: #dbf8fa;
-    --color-primary-300: #f2fafb;
-    --color-primary-600: #dbf8fa;
-    --color-secondary: #ffa630;
+    --color-primary: var(--gold-normal);
+    --color-primary-hover: var(--gold-normal-hover);
+    --color-primary-200: var(--gold-light-active);
+    --color-primary-300: var(--gold-light);
+    --color-primary-600: var(--gold-dark);
+    --color-secondary: var(--blue-normal);
+    --color-secondary-hover: var(--blue-normal-hover);
 
     /* UI Backgrounds */
-    --color-bg: #f9f9fb;
-    --color-bg-alt: #ffffff;
+    --color-bg: #F5F2E8;
+    --color-bg-alt: #f9f9fb;
     --color-bg-card: #ffffff;
     --color-dashboard-control-active-border: #1bbfc4;
     --color-dashboard-role-selected-bg: #e9f7f8;
@@ -124,11 +150,6 @@
     --color-stats-blue-bg: #dff6f7;
     --color-stats-gray: #454d56;
     --color-stats-gray-bg: #f4f5f7;
-
-    /* ================= Survey Status Colors ================= */
-    --color-status-draft: #269fbb;
-    --color-status-published: #69aa88;
-    --color-status-closed: #dda77f;
 
     /* Borders */
     --border-width-sm: 1px;
@@ -218,9 +239,10 @@
     --font-bold: 700;
     --font-extrabold: 900;
 
-    /* ================= shadcn/ui bridge ================= */
-    /* Every shadcn token points at a design token, so every shadcn
-       component automatically uses the Aqar Road palette. */
+    /* ================= shadcn/ui bridge (runtime) ================= */
+    /* Gives the shadcn variables their real values.
+       For example: `--primary` is our gold, `--background` is our page color.
+       This is what classes like `bg-primary` and `text-foreground` resolve to. */
     --background: var(--color-bg);
     --foreground: var(--color-text-primary);
     --card: var(--color-bg-card);
@@ -228,9 +250,9 @@
     --popover: var(--color-bg-alt);
     --popover-foreground: var(--color-text-primary);
     --primary: var(--color-primary);
-    --primary-foreground: #ffffff;
+    --primary-foreground: var(--blue-darker);
     --secondary: var(--color-secondary);
-    --secondary-foreground: var(--color-text-primary);
+    --secondary-foreground: #ffffff;
     --muted: var(--color-form);
     --muted-foreground: var(--color-text-secondary);
     --accent: var(--color-primary-300);
@@ -248,7 +270,7 @@
     --sidebar: var(--color-bg-alt);
     --sidebar-foreground: var(--color-text-primary);
     --sidebar-primary: var(--color-primary);
-    --sidebar-primary-foreground: #ffffff;
+    --sidebar-primary-foreground: var(--blue-darker);
     --sidebar-accent: var(--color-primary-300);
     --sidebar-accent-foreground: var(--color-text-primary);
     --sidebar-border: var(--border-color);

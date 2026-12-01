@@ -75,7 +75,7 @@ src/
 │   ├── hooks/                  # Shared React hooks
 │   ├── types/                  # Shared TypeScript types
 │   └── utils/                  # Shared utilities
-└── styles/
+└── design-system/
     └── variables.css           # Design tokens + shadcn theme bridge
 ```
 
