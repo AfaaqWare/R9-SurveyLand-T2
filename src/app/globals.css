@@ -18,8 +18,20 @@
   body {
     @apply bg-background text-foreground;
   }
-}
+}                                            
+/* ================== Layout =========================== */
+  .ds-container {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: 16px;
+    max-width: 1320px;
+  }
 
+  @media (min-width: 1024px) {
+    .ds-container {
+      width: 92%;
+    }
+  }
 /* ========== @utility tokens (variant-capable) ========== */
 @layer utilities {
   /* ================= Brand ================= */
@@ -63,6 +75,9 @@
   }
   .ds-bg-primary-300 {
     background-color: var(--color-primary-300);
+  }
+  .ds-bg-blue-light{
+    background-color: #E0E2E7;
   }
 
   /* ================= Status ================= */
@@ -165,7 +180,12 @@
   .ds-text-role {
     color: var(--color-role);
   }
-
+  .ds-text-blue-dark{
+    color:var(--blue-dark-hover)
+  }
+  .ds-text-gold-dark{
+    color:var(--gold-dark-hover)
+  }
   /* ================= Borders ================= */
   .ds-border {
     border-color: var(--border-color);
@@ -225,3 +245,32 @@
     transition-timing-function: var(--ease-out);
   }
 }
+
+ /* ================= font-weight ================= */
+  .ds-font-regular{
+    font-weight: var(--font-regular);
+  }
+  .ds-font-medium{
+    font-weight: var(--font-medium);
+  }
+  .ds-font-bold{
+    font-weight: var(--font-bold);
+  }
+  .ds-font-extrabold{
+    font-weight: var(--font-extrabold);
+  }
+
+  /* ================= RADIUS ================= */
+  .ds-rounded-sm {
+    border-radius: var(--radius-sm);
+  }
+  .ds-rounded-md {
+    border-radius: var(--radius-md);
+  }
+  .ds-rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .ds-rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+
