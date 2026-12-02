@@ -6,7 +6,7 @@ import FooterBottomBar from "../molucules/FooterBottomBar";
 
 export default function Footer() {
   return (
-    <footer dir="rtl" className="py-5 px-3 bg-[#1C2638]">
+    <footer dir="rtl" className="py-2 px-3 bg-[#1C2638]">
       <div className="footer-container container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:flex lg:justify-between lg:items-start gap-8 lg:gap-10 px-4 md:px-10 pt-6 pb-10 lg:pb-12">
         <FooterBrand />
         <FooterQuickLinks />
