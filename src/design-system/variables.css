@@ -73,21 +73,21 @@
     /* ================= Color Palette ================= */
     /* Blue */
     --blue-light: #eaecef;
-    --blue-light-hover: #e0e2e7;
+    --blue-light-hover: #e0e2e7; /*hero-title*/
     --blue-light-active: #bfc3cd;
-    --blue-normal: #2f3f5d;
+    --blue-normal: #2f3f5d; /*divider*/
     --blue-normal-hover: #2a3954;
     --blue-normal-active: #26324a;
-    --blue-dark: #232f46;
-    --blue-dark-hover: #1c2638;
+    --blue-dark: #232f46; /*hero-bg(#163347)*/
+    --blue-dark-hover: #1c2638; /*ink*/
     --blue-dark-active: #151c2a;
     --blue-darker: #101621;
 
     /* Gold */
     --gold-light: #f8f6f0;
     --gold-light-hover: #f5f2e8;
-    --gold-light-active: #e9e3d0;
-    --gold-normal: #b9a666;
+    --gold-light-active: #e9e3d0; /*tab-active*/
+    --gold-normal: #b9a666; /*gold, hero accent(#c7b575)*/
     --gold-normal-hover: #a7955c;
     --gold-normal-active: #948552;
     --gold-dark: #8b7d4d;
@@ -95,6 +95,7 @@
     --gold-dark-active: #534b2e;
     --gold-darker: #413a24;
 
+    --gold-focus: #75632d;
 
     /* Brand Colors */
     --color-primary: var(--gold-normal);
@@ -106,9 +107,12 @@
     --color-secondary-hover: var(--blue-normal-hover);
 
     /* UI Backgrounds */
-    --color-bg: #F5F2E8;
+    --color-field: #ebebeb;
+    --color-line: #d9d2bd;
+    --color-bg: #F5F2E8; /*panel*/
     --color-bg-alt: #f9f9fb;
     --color-bg-card: #ffffff;
+    --color-badge: #318ced;
     --color-dashboard-control-active-border: #1bbfc4;
     --color-dashboard-role-selected-bg: #e9f7f8;
     --color-dashboard-role-icon-bg: #f7f9fb;
@@ -128,6 +132,7 @@
     /* Text Colors */
     --color-text-primary: #1e1f24;
     --color-text-secondary: #62636c;
+    --color-field-text: #5e5d5d;
     --color-text-disabled: #80828d;
     --color-text-faqcard: #1e1f24;
     --color-text-dash: #000;
@@ -171,6 +176,7 @@
     --radius-3xl: 28px;
     --radius-4xl: 32px;
 
+
     /* Shadows */
     --shadow-sm: 0 1px 3px rgba(233, 227, 227, 0.31);
     --shadow-md: 0 4px 6px rgba(175, 169, 169, 0.722);
@@ -195,9 +201,12 @@
     /* Typography */
     --font-sans: var(--font-cairo), sans-serif;
     --font-heading: var(--font-cairo), sans-serif;
-    --title-xl: clamp(2.5rem, 1.5rem + 4vw, 4rem); /* 40 → 64px */
-    --title-lg: clamp(2rem, 1.4rem + 2.5vw, 3rem); /* 32 → 48px */
-    --title-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem); /* 24 → 32px */
+    --title-xl: clamp(2.5rem, 1.5rem + 4vw, 4rem);
+    /* 40 → 64px */
+    --title-lg: clamp(2rem, 1.4rem + 2.5vw, 3rem);
+    /* 32 → 48px */
+    --title-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+    /* 24 → 32px */
     --title-sm: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
 
     --text-2xs: 0.5625rem;
