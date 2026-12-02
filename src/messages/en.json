@@ -15,5 +15,21 @@
       "description": "Sorry, the page you are looking for does not exist or has been moved.",
       "backHome": "Back to home"
     }
+  },
+  "guest": {
+    "about": {
+      "hero": {
+        "title1": "Reshaping the",
+        "title2": "real estate search experience in Egypt",
+        "description1": "Our goal: for every Egyptian to find their dream home easily and safely.",
+        "description2": "Today we are proud to serve more than 120,000 users every month.",
+        "stats": {
+          "activeUsers": "Active users",
+          "listedProperties": "Listed properties",
+          "realEstateAgents": "Real estate agents",
+          "yearsExperience": "Years of experience"
+        }
+      }
+    }
   }
 }
