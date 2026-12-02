@@ -294,6 +294,23 @@
   background-color: var(--color-secondary);
 }
 
+  .ds-bg-blue-dark{
+    background-color: var(--color-bg-blue-dark);
+  }
+
+  /* ================= Status ================= */
+  .ds-bg-success {
+    background-color: var(--color-success);
+  }
+  .ds-bg-success-soft {
+    background-color: var(--color-success-bg);
+  }
+  .ds-bg-danger-soft {
+    background-color: var(--color-danger-bg);
+  }
+  .ds-bg-role-soft {
+    background-color: var(--color-role-bg);
+  }
 /* ================= Background ================= */
 @utility ds-bg {
   background-color: var(--color-bg);
@@ -386,6 +403,105 @@
   background-color: var(--color-status-closed);
 }
 
+   /* ================= Text Size ================= */
+
+  .ds-text-2xs {
+    font-size: var(--text-2xs);  
+  }
+  .ds-text-xs {
+    font-size: var(--text-xs);  
+  }
+  .ds-text-sm {
+    font-size: var(--text-sm);  
+  }
+  .ds-text-base {
+    font-size: var(--text-base);  
+  }
+  .ds-text-md {
+    font-size: var(--text-md);  
+  }
+  .ds-text-lg {
+    font-size: var(--text-lg);  
+  }
+  .ds-text-xl {
+    font-size: var(--text-xl);  
+  }
+
+  /* ================= Text weight ================= */
+
+  .ds-text-regular {
+    font-weight: var(--font-regular);
+  }
+  .ds-text-medium {
+    font-weight: var(--font-medium);
+  }
+  .ds-text-bold {
+    font-weight: var(--font-bold);
+  }
+  .ds-text-extrabold {
+    font-weight: var(--font-extrabold);
+  }
+
+
+  /* ================= Borders ================= */
+  .ds-border {
+    border-color: var(--border-color);
+  }
+  .ds-border-alt {
+    border-color: var(--border-color-alt);
+  }
+  .ds-border-card {
+    border-color: var(--border-color-card);
+  }
+  .ds-border-muted {
+    border-color: var(--border-color-muted);
+  }
+  .ds-border-focus {
+    border-color: var(--border-color-focus);
+  }
+  .ds-border-primary {
+    border-color: var(--color-primary);
+  }
+  .ds-border-secondary {
+    border-color: var(--color-secondary);
+  }
+  .ds-border-error {
+    border-color: var(--color-error);
+  }
+
+  /* ================= Borders ================= */
+
+  .ds-radius-sm {
+    border-radius: var(--radius-sm);
+  }
+  .ds-radius-md {
+    border-radius: var(--radius-md);
+  }
+  .ds-radius-lg {
+    border-radius: var(--radius-lg);
+  }
+  .ds-radius-xl {
+    border-radius: var(--radius-xl);
+  }
+  
+
+
+  /* ================= Shadows ================= */
+  .ds-shadow-sm {
+    box-shadow: var(--shadow-sm);
+  }
+  .ds-shadow-md {
+    box-shadow: var(--shadow-md);
+  }
+  .ds-shadow-lg {
+    box-shadow: var(--shadow-lg);
+  }
+  .ds-shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .ds-shadow-faq-card {
+    box-shadow: var(--shadow-faq-card);
+  }
 /* ================= Text ================= */
 @utility ds-text-primary {
   color: var(--color-text-primary);
