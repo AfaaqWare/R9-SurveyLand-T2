@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { mapCard } from "@/assets/images/images";
 import { Button } from "@/shared/components/ui/button";
 import { TrendingUp, Navigation } from "lucide-react";
+import { mapSectionImage } from "@/assets/images/images";
 
-export default function MapCard() {
+export default function MapSection() {
   return (
     <section className="px-4 md:px-10 py-5">
       <div className="flex flex-col md:flex-row items-center gap-4 rounded-2xl bg-[#f5f2e8] p-6 md:p-10">
@@ -64,7 +64,7 @@ export default function MapCard() {
         <div className="w-full md:w-1/2">
           <Image
             className="w-full h-auto aspect-17/10 object-cover rounded-xl"
-            src={mapCard}
+            src={mapSectionImage}
             alt="البحث بالخريطة التفاعلية"
           />
         </div>

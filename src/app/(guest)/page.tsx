@@ -1,8 +1,8 @@
-import MapCard from "@/modules/guest/components/organisms/map-card/MapCard";
+import MapSection from "@/modules/guest/components/organisms/map-section/MapSection";
 
 export default function Home() {
   return (
-	<MapCard/>
+	<MapSection/>
    
   )
 }
