@@ -29,6 +29,7 @@
   --color-secondary-foreground: var(--secondary-foreground);
   --color-secondary-hover: var(--blue-normal-hover);
   --color-gold-normal: var(--gold-normal);
+  --color-gold-normal-hover: var(--gold-normal-hover);
   --color-badge: var(--color-badge);
   --color-blue-dark: var(--blue-dark);
   --color-blue-light: var(--blue-light);
@@ -38,6 +39,8 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
   --color-border: var(--border);
+  --color-field: var(--color-field);
+  --color-field-text: var(--color-field-text);
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-chart-1: var(--chart-1);
