@@ -28,6 +28,8 @@
   --color-secondary: var(--blue-normal);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-secondary-hover: var(--blue-normal-hover);
+  --color-gold-normal: var(--gold-normal);
+  --color-badge: var(--color-badge);
   --color-blue-dark: var(--blue-dark);
   --color-blue-light: var(--blue-light);
   --color-muted: var(--muted);
