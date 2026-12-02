@@ -29,6 +29,7 @@
   --color-secondary-foreground: var(--secondary-foreground);
   --color-secondary-hover: var(--blue-normal-hover);
   --color-blue-dark: var(--blue-dark);
+  --color-blue-light: var(--blue-light);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
