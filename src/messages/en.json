@@ -15,5 +15,13 @@
       "description": "Sorry, the page you are looking for does not exist or has been moved.",
       "backHome": "Back to home"
     }
+  },
+  "about": {
+    "contact": {
+      "title": "Are You Ready to Start Your Real Estate Journey?",
+      "description": "Join thousands of property seekers and advertisers on Aqar Road today",
+      "addProperty": "List Your Property for Free",
+      "contactUs": "Contact Us"
+    }
   }
 }
