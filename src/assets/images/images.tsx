@@ -5,7 +5,7 @@ import team3 from "./team3.svg"
 import team4 from "./team4.svg"
 import team5 from "./team5.svg"
 import Rectangle from "../images/Rectangle 4209.png";
-
+import mapSectionImage from '@/assets/images/map-section.jpg'
 
 export{
   team1,
@@ -14,4 +14,5 @@ export{
   team4,
   team5,
   Rectangle,
+  mapSectionImage,
 }
