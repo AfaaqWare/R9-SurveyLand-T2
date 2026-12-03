@@ -4,7 +4,14 @@ import team2 from "./team2.svg"
 import team3 from "./team3.svg"
 import team4 from "./team4.svg"
 import team5 from "./team5.svg"
+import Rectangle from "../images/Rectangle 4209.png";
 
 
-
-export{team1,team2,team3,team4,team5}
+export{
+  team1,
+  team2,
+  team3,
+  team4,
+  team5,
+  Rectangle,
+}

@@ -22,12 +22,13 @@
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
+  --color-primary: var(--gold-normal);
   --color-primary-foreground: var(--primary-foreground);
-  --color-primary-hover: var(--color-primary-hover);
-  --color-secondary: var(--secondary);
+  --color-primary-hover: var(--gold-normal-hover);
+  --color-secondary: var(--blue-normal);
   --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary-hover: var(--color-secondary-hover);
+  --color-secondary-hover: var(--blue-normal-hover);
+  --color-blue-dark: var(--blue-dark);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
@@ -49,6 +50,21 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Custom color */
+
+  --color-blue: var(--blue-normal);
+  --color-blue-hover: var(--blue-normal-hover);
+  --color-gold: var(--gold-normal);
+  --color-gold-hover: var(--gold-normal-hover);
+  --color-blue-dark: var(--blue-dark);
+  --color-blue-dark-hover: var(--blue-dark-hover);
+  --color-blue-dark-active: var(--blue-dark-active);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-dark-hover: var(--gold-dark-hover);
+  --color-gold-dark-active: var(--gold-dark-active);
+
+
 
   /* Radius */
   --radius-sm: var(--radius-sm);
@@ -116,6 +132,7 @@
     --color-text-panel: #ffffff;
     --color-bg-disabled: #eff0f3;
     --color-bg-table: #f8f9fb;
+    --color-bg-blue-dark:#1C2638;
 
     /* Status Colors */
     --color-success: #16a34a;
@@ -194,9 +211,12 @@
     /* Typography */
     --font-sans: var(--font-cairo), sans-serif;
     --font-heading: var(--font-cairo), sans-serif;
-    --title-xl: clamp(2.5rem, 1.5rem + 4vw, 4rem); /* 40 → 64px */
-    --title-lg: clamp(2rem, 1.4rem + 2.5vw, 3rem); /* 32 → 48px */
-    --title-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem); /* 24 → 32px */
+    --title-xl: clamp(2.5rem, 1.5rem + 4vw, 4rem);
+    /* 40 → 64px */
+    --title-lg: clamp(2rem, 1.4rem + 2.5vw, 3rem);
+    /* 32 → 48px */
+    --title-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+    /* 24 → 32px */
     --title-sm: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
 
     --text-2xs: 0.5625rem;

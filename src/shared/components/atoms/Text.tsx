@@ -1,41 +1,62 @@
-import { cn } from "@/lib/utils";
-import React from "react";
 
-interface TextProp {
-  children?: React.ReactNode;
-  center?: boolean;
-  variant?: "primary" ;
-  size?: "sm" | "md" | "lg";
+import React from "react";
+import { cn } from "@/lib/utils";
+
+interface TextProps {
+  as?: React.ElementType;
+  size?: "xs" | "sm" | "base" | "md" | "lg" | "xl";
+  color?: "primary" | "secondary" | "disabled" | "success" | "error" | "white";
+  weight?: "regular" | "medium" | "bold" | "extrabold";
+  align?: "left" | "center" | "right";
   className?: string;
+  children: React.ReactNode;
 }
 
+const sizeStyles = {
+  xs: "ds-text-xs",
+  sm: "ds-text-sm",
+  base: "ds-text-base",
+  md: "ds-text-md",
+  lg: "ds-text-lg",
+  xl: "ds-text-xl",
+};
+
+const weightStyles = {
+  regular: "ds-text-regular",
+  medium: "ds-text-medium",
+  bold: "ds-text-bold",
+  extrabold: "ds-text-extrabold",
+};
+
+const colorStyles = {
+  primary: "ds-text-primary",
+  secondary: "ds-text-secondary",
+  disabled: "ds-text-disabled",
+  success: "ds-text-success",
+  error: "ds-text-error",
+  white: "text-white",
+};
+
 export default function Text({
-  children,
-  center = false,
-  variant = "primary",
+  as: Component = "p",
   size = "md",
+  color = "primary",
+  weight = "regular",
+  align,
   className,
-}: TextProp) {
-  const sizes = {
-    sm: "text-sm md:text-base",
-    md: "text-base ",
-    lg: "text-lg",
-  };
-  const variants = {
-    primary: "ds-text-blue-dark"
-  };
-
-
+  children,
+}: TextProps) {
   return (
-    <p
+    <Component
       className={cn(
-        sizes[size],
-        variants[variant],
-        center ? "text-center" : "",
-        className,
+        sizeStyles[size],
+        weightStyles[weight],
+        colorStyles[color],
+        align && `text-${align}`,
+        className
       )}
     >
       {children}
-    </p>
+    </Component>
   );
 }
