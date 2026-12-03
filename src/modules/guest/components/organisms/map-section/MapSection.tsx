@@ -2,8 +2,9 @@ import Image from "next/image";
 import { Button } from "@/shared/components/ui/button";
 import { TrendingUp, Navigation } from "lucide-react";
 import { mapSectionImage } from "@/assets/images/images";
-
+import { useTranslations } from "next-intl";
 export default function MapSection() {
+  const t = useTranslations("mapsection");
   return (
     <section className="px-4 md:px-10 py-5">
       <div className="flex flex-col md:flex-row items-center gap-4 rounded-2xl bg-[#f5f2e8] p-6 md:p-10">
@@ -14,15 +15,14 @@ export default function MapSection() {
               size="sm"
               className="font-bold text-xs text-secondary font-sans px-3 py-4 w-fit bg-[#efe6c4] "
             >
-              جديد وحصرى
+              {t("badge")}
             </Button>
 
             <h2 className="font-heading  text-2xl font-bold   ">
-              ابحث بالخريطة التفاعلية
+              {t("title")}
             </h2>
             <p className="font-sans font-medium max-w-md  text-muted-foreground">
-              اكتشف الأحياء الواعدة وقارن بين الأسعار في مناطقك المفضلة مباشرة
-              عبر خريطتنا الذكية المحدثة لحظياً.
+              {t("description")}
             </p>
           </div>
           <div className="flex flex-col gap-4">
@@ -32,10 +32,10 @@ export default function MapSection() {
               </span>
               <div>
                 <h3 className="font-heading text-base font-bold  ">
-                  تحديد المواقع بدقة
+                  {t("locationTitle")}
                 </h3>
                 <p className=" text-[#6f643d] text-sm">
-                  اعثر على الخدمات القريبة مثل المدارس والمستشفيات
+                  {t("locationDescription")}
                 </p>
               </div>
             </div>
@@ -45,10 +45,10 @@ export default function MapSection() {
               </span>
               <div>
                 <h3 className="font-heading text-base font-bold  ">
-                  تحليلات أسعار الحي
+                  {t("analyticsTitle")}
                 </h3>
                 <p className="text-[#6f643d] text-sm ">
-                  رسم بياني يوضح تطور أسعار المتر في كل حي.
+                  {t("analyticsDescription")}
                 </p>
               </div>
             </div>
@@ -57,7 +57,7 @@ export default function MapSection() {
               size="lg"
               className="font-sans font-bold text-[#1c2638] border-primary px-5 w-fit  "
             >
-              تفعيل الموقع
+              {t("button")}
             </Button>
           </div>
         </div>
@@ -65,7 +65,8 @@ export default function MapSection() {
           <Image
             className="w-full h-auto aspect-17/10 object-cover rounded-xl"
             src={mapSectionImage}
-            alt="البحث بالخريطة التفاعلية"
+            alt={t("imageAlt")}
+            loading="eager"
           />
         </div>
       </div>

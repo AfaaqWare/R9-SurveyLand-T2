@@ -15,5 +15,16 @@
       "description": "Sorry, the page you are looking for does not exist or has been moved.",
       "backHome": "Back to home"
     }
+  },
+  "mapsection": {
+    "badge": "New & Exclusive",
+    "title": "Search with the Interactive Map",
+    "description": "Discover promising neighborhoods and compare prices in your favorite areas using our smart, real-time updated map.",
+    "locationTitle": "Precise Location Detection",
+    "locationDescription": "Find nearby services such as schools and hospitals",
+    "analyticsTitle": "Neighborhood Price Analytics",
+    "analyticsDescription": "A chart showing price per square meter trends in each neighborhood.",
+    "button": "Enable Location",
+    "imageAlt": "Interactive Map Search"
   }
 }
