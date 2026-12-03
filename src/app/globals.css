@@ -88,6 +88,8 @@
 
   .ds-bg-primary-300 {
     background-color: var(--color-primary-300);
+  }
+}
 /* ========== Custom utilities ========== */
 /* Defined with `@utility` (not `@layer utilities`) so Tailwind IntelliSense
    suggests them in `className`, and variants like `hover:ds-bg-primary` work. */
@@ -267,6 +269,7 @@
 
   .ds-text-role {
     color: var(--color-role);
+  }
 /* ================= Status ================= */
 @utility ds-bg-success {
   background-color: var(--color-success);

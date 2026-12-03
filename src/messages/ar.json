@@ -1,4 +1,9 @@
 {
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "التبديل إلى {language}"
+  },
   "ui-state": {
     "empty": {
       "default": "لا توجد بيانات لعرضها."
