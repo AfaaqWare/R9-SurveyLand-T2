@@ -15,5 +15,47 @@
       "description": "Sorry, the page you are looking for does not exist or has been moved.",
       "backHome": "Back to home"
     }
+
+
+
+
+
+
+
+
+
+
+
+  },
+   "navbar": {
+    "logoAlt": "Aqar Road",
+    "home": "Home",
+    "properties": "Properties",
+    "projects": "Projects",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "appointments": "Book an Appointment",
+    "login": "Log In",
+    "addProperty": "Add Property"
+  },
+   "footer": {
+    "logoAlt": "Aqaar Road logo",
+    "brandName": "Aqaar Road",
+    "description": "The most trusted real estate platform in Egypt and the Middle East, offering integrated residential and investment solutions with a modern technical touch.",
+    "quickLinks": "Quick Links",
+    "about": "About Us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "contact": "Contact Us",
+    "projects": "Projects",
+    "newCapital": "New Administrative Capital Projects",
+    "newAlamein": "New Alamein Projects",
+    "villasForSale": "Villas for Sale",
+    "apartmentsForSale": "Apartments for Sale",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to get the latest projects and exclusive real estate offers.",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "copyright": "© 2026 All rights reserved Aqar Road."
   }
 }

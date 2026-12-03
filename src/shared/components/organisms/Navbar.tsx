@@ -2,17 +2,19 @@
 
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import NavLogo from "../molucules/NavLogo";
+import { useLocale } from "next-intl";
+import NavLogo from "../atoms/NavLogo";
 import NavLinks from "../molucules/NavLinks";
 import NavActions from "../molucules/NavActions";
 import MobileMenu from "../molucules/MobileMenu";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const locale = useLocale();
 
   return (
     <nav
-      dir="rtl"
+      dir={locale === "ar" ? "rtl" : "ltr"}
       className="bg-[#F8F6F0] sticky top-0 z-50 w-full px-4 md:px-12 py-3"
     >
       <div className="navbar-contain flex justify-between items-center gap-3">

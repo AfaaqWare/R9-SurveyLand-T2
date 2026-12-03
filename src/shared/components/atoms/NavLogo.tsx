@@ -1,11 +1,14 @@
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 export default function NavLogo() {
+  const t = useTranslations("navbar");
+
   return (
     <div className="icon-holder flex justify-center items-center">
       <Image
-        src="/navicon.svg"
-        alt="عقار رود"
+        src="/assets/images/navicon.svg"
+        alt={t("logoAlt")}
         width={183}
         height={48}
         priority
