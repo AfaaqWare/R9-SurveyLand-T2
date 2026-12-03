@@ -34,6 +34,12 @@
           "realEstateAgents": "Real estate agents",
           "yearsExperience": "Years of experience"
         }
+      },
+      "contact": {
+        "title": "Are You Ready to Start Your Real Estate Journey?",
+        "description": "Join thousands of property seekers and advertisers on Aqar Road today",
+        "addProperty": "List Your Property for Free",
+        "contactUs": "Contact Us"
       }
     }
   }
