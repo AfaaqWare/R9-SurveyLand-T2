@@ -1,8 +1,13 @@
-interface Props {
+
+import React from "react";
+import { cn } from "@/lib/utils";
+
+interface TextProps {
+  as?: React.ElementType;
   size?: "xs" | "sm" | "base" | "md" | "lg" | "xl";
   color?: "primary" | "secondary" | "disabled" | "success" | "error" | "white";
   weight?: "regular" | "medium" | "bold" | "extrabold";
-  center?: boolean;
+  align?: "left" | "center" | "right";
   className?: string;
   children: React.ReactNode;
 }
@@ -32,27 +37,26 @@ const colorStyles = {
   white: "text-white",
 };
 
-function Text({
+export default function Text({
+  as: Component = "p",
   size = "md",
   color = "primary",
   weight = "regular",
-  center = false,
-  className = "",
+  align,
+  className,
   children,
-}: Props) {
+}: TextProps) {
   return (
-    <p
-      className={`
-        ${sizeStyles[size]}
-        ${weightStyles[weight]}
-        ${colorStyles[color]}
-        ${center ? "text-center" : "text-right"}
-        ${className}
-      `}
+    <Component
+      className={cn(
+        sizeStyles[size],
+        weightStyles[weight],
+        colorStyles[color],
+        align && `text-${align}`,
+        className
+      )}
     >
       {children}
-    </p>
+    </Component>
   );
 }
-
-export default Text;
