@@ -1,4 +1,9 @@
 {
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
   "ui-state": {
     "empty": {
       "default": "There is no data to display."
@@ -15,19 +20,8 @@
       "description": "Sorry, the page you are looking for does not exist or has been moved.",
       "backHome": "Back to home"
     }
-
-
-
-
-
-
-
-
-
-
-
   },
-   "navbar": {
+  "navbar": {
     "logoAlt": "Aqar Road",
     "home": "Home",
     "properties": "Properties",
@@ -38,7 +32,7 @@
     "login": "Log In",
     "addProperty": "Add Property"
   },
-   "footer": {
+  "footer": {
     "logoAlt": "Aqaar Road logo",
     "brandName": "Aqaar Road",
     "description": "The most trusted real estate platform in Egypt and the Middle East, offering integrated residential and investment solutions with a modern technical touch.",
@@ -57,5 +51,21 @@
     "emailPlaceholder": "Your email",
     "subscribe": "Subscribe",
     "copyright": "© 2026 All rights reserved Aqar Road."
+  },
+  "guest": {
+    "about": {
+      "hero": {
+        "title1": "Reshaping the",
+        "title2": "real estate search experience in Egypt",
+        "description1": "Our goal: for every Egyptian to find their dream home easily and safely.",
+        "description2": "Today we are proud to serve more than 120,000 users every month.",
+        "stats": {
+          "activeUsers": "Active users",
+          "listedProperties": "Listed properties",
+          "realEstateAgents": "Real estate agents",
+          "yearsExperience": "Years of experience"
+        }
+      }
+    }
   }
 }

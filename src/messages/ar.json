@@ -1,4 +1,9 @@
 {
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "التبديل إلى {language}"
+  },
   "ui-state": {
     "empty": {
       "default": "لا توجد بيانات لعرضها."
@@ -16,7 +21,23 @@
       "backHome": "العودة إلى الصفحة الرئيسية"
     }
   },
-  "navbar": {
+  "guest": {
+    "about": {
+      "hero": {
+        "title1": "نُعيد تشكيل تجربة",
+        "title2": "البحث العقاري في مصر",
+        "description1": "هدفنا : أن يجد كل مصري منزل أحلامه بسهولة وأمان.",
+        "description2": "اليوم نفخر بخدمة أكثر من 120 ألف مستخدم شهرياً.",
+        "stats": {
+          "activeUsers": "مستخدم نشط",
+          "listedProperties": "عقار مدرج",
+          "realEstateAgents": "وكيل عقاري",
+          "yearsExperience": "سنوات خبرة"
+        }
+      }
+    }
+  },
+    "navbar": {
     "logoAlt": "عقار رود",
     "home": "الرئيسية",
     "properties": "عقارات",
