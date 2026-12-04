@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from 'react';
 import { ChevronDown, House, MapPin, Wallet, type LucideIcon } from 'lucide-react';
-import Button from '../../../atoms/home/hero/HeroButton';
+import Button from '../../atoms/home/hero/HeroButton';
 import { BUY_BUDGETS, PROPERTY_TYPES, RENT_BUDGETS, TABS, type Tab } from '@/modules/guest/utils/heroData';
 import { useTranslations } from 'next-intl';
 

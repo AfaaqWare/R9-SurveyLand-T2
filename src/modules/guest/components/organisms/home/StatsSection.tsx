@@ -1,4 +1,4 @@
-import StatItem from "@/modules/guest/components/molecules/home/hero/StatItem";
+import StatItem from "@/modules/guest/components/molecules/home/StatItem";
 import { STATS } from '@/modules/guest/utils/heroData';
 import { getTranslations } from 'next-intl/server';
 

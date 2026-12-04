@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import HeroIntro from '../../../molecules/home/hero/HeroIntro';
+import HeroIntro from '../../molecules/home/HeroIntro';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Hero() {
