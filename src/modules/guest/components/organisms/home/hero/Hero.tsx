@@ -1,14 +1,18 @@
 import Image from 'next/image';
 import HeroIntro from '../../../molecules/home/hero/HeroIntro';
-export default function Hero() {
+import { getTranslations } from 'next-intl/server';
+
+export default async function Hero() {
+  const t = await getTranslations('Home.hero');
+
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative isolate flex min-h-[480px] flex-col items-center gap-6 bg-hero-bg pt-10 pb-24 md:aspect-[2.6/1] md:min-h-0 md:pt-[4.6vw] md:pb-0"
+      className="relative isolate flex min-h-[480px] flex-col items-center gap-6 bg-blue-dark pt-10 pb-24 md:aspect-[2.6/1] md:min-h-0 md:pt-[4.6vw] md:pb-0"
     >
       <Image
         src="/assets/images/hero-background.jpg"
-        alt="فيلا عصرية بواجهات زجاجية وحديقة مضاءة عند الغروب"
+        alt={t('imageAlt')}
         fill
         priority
         sizes="100vw"
@@ -17,9 +21,7 @@ export default function Hero() {
       <div className="absolute inset-0 -z-10 bg-black/15" />
       <HeroIntro />
       <h1 id="hero-heading" className="px-4 text-center text-[36px] leading-[1.24] font-bold tracking-tight text-blue-light [text-shadow:0_4px_4px_rgb(0_0_0/0.25)] md:text-fluid-xl">
-        اكتشف منزلك القادم في قلب
-        <br />
-        الجمهورية
+        {t('titleLine1')} <br /> {t('titleLine2')}
       </h1>
     </section>
   );

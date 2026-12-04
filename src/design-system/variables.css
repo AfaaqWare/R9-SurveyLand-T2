@@ -18,36 +18,51 @@
   /* Color names Tailwind can use */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
+
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
+
   --color-primary: var(--gold-normal);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-hover: var(--gold-normal-hover);
+
   --color-secondary: var(--blue-normal);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-secondary-hover: var(--blue-normal-hover);
+
   --color-gold-normal: var(--gold-normal);
   --color-gold-normal-hover: var(--gold-normal-hover);
+  --color-gold-focus: var(--gold-focus);
+
   --color-badge: var(--color-badge);
+
   --color-blue-dark: var(--blue-dark);
   --color-blue-light: var(--blue-light);
+  
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
+  
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  
   --color-destructive: var(--destructive);
   --color-border: var(--border);
+  --color-tab-active: var(--blue-dark-hover);
   --color-field: var(--color-field);
   --color-field-text: var(--color-field-text);
+  --color-panel: var(--color-bg); 
   --color-input: var(--input);
   --color-ring: var(--ring);
+
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -79,28 +94,27 @@
     /* ================= Color Palette ================= */
     /* Blue */
     --blue-light: #eaecef;
-    --blue-light-hover: #e0e2e7; /*hero-title*/
+    --blue-light-hover: #e0e2e7;
     --blue-light-active: #bfc3cd;
-    --blue-normal: #2f3f5d; /*divider*/
+    --blue-normal: #2f3f5d;
     --blue-normal-hover: #2a3954;
     --blue-normal-active: #26324a;
-    --blue-dark: #232f46; /*hero-bg(#163347)*/
-    --blue-dark-hover: #1c2638; /*ink*/
+    --blue-dark: #232f46;
+    --blue-dark-hover: #1c2638;
     --blue-dark-active: #151c2a;
     --blue-darker: #101621;
 
     /* Gold */
     --gold-light: #f8f6f0;
     --gold-light-hover: #f5f2e8;
-    --gold-light-active: #e9e3d0; /*tab-active*/
-    --gold-normal: #b9a666; /*gold, hero accent(#c7b575)*/
+    --gold-light-active: #e9e3d0;
+    --gold-normal: #b9a666;
     --gold-normal-hover: #a7955c;
     --gold-normal-active: #948552;
     --gold-dark: #8b7d4d;
     --gold-dark-hover: #6f643d;
     --gold-dark-active: #534b2e;
     --gold-darker: #413a24;
-
     --gold-focus: #75632d;
 
     /* Brand Colors */
@@ -115,7 +129,7 @@
     /* UI Backgrounds */
     --color-field: #ebebeb;
     --color-line: #d9d2bd;
-    --color-bg: #F5F2E8; /*panel*/
+    --color-bg: #F5F2E8;
     --color-bg-alt: #f9f9fb;
     --color-bg-card: #ffffff;
     --color-badge: #318ced;

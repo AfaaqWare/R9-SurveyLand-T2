@@ -1,7 +1,7 @@
 import type { ButtonHTMLAttributes } from 'react';
 
 const styles = {
-  primary: 'rounded-md bg-gold-normal px-7 hover:bg-gold-hover md:px-[2.6vw]',
+  primary: 'rounded-md bg-primary px-7 hover:bg-primary-hover md:px-[2.6vw]',
   link: 'px-3 underline',
 };
 
