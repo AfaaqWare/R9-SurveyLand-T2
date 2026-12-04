@@ -1,4 +1,9 @@
 {
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "التبديل إلى {language}"
+  },
   "ui-state": {
     "empty": {
       "default": "لا توجد بيانات لعرضها."
@@ -68,5 +73,58 @@
       "projects": "مشروع حصري",
       "partners": "شريك معتمد"
     }
+  },
+  "guest": {
+    "about": {
+      "hero": {
+        "title1": "نُعيد تشكيل تجربة",
+        "title2": "البحث العقاري في مصر",
+        "description1": "هدفنا : أن يجد كل مصري منزل أحلامه بسهولة وأمان.",
+        "description2": "اليوم نفخر بخدمة أكثر من 120 ألف مستخدم شهرياً.",
+        "stats": {
+          "activeUsers": "مستخدم نشط",
+          "listedProperties": "عقار مدرج",
+          "realEstateAgents": "وكيل عقاري",
+          "yearsExperience": "سنوات خبرة"
+        }
+      },
+      "contact": {
+        "title": "هل أنت مستعد تبدأ رحلتك العقارية؟",
+        "description": "انضم لآلاف الباحثين والمعلنين على عقار رود اليوم",
+        "addProperty": "أضف عقارك مجاناً",
+        "contactUs": "تواصل معنا"
+      }
+    }
+  },
+  "navbar": {
+    "logoAlt": "عقار رود",
+    "home": "الرئيسية",
+    "properties": "عقارات",
+    "projects": "مشاريع",
+    "contact": "تواصل معنا",
+    "about": "تعرف علينا",
+    "appointments": "حجز موعد",
+    "login": "تسجيل الدخول",
+    "addProperty": "أضف عقار"
+  },
+  "footer": {
+    "logoAlt": "شعار عقار رود",
+    "brandName": "عقار رود",
+    "description": "المنصة العقارية الأكثر ثقة في مصر والشرق الاوسط ، نوفر لك حلولاً سكنية واستثمارية متكاملة بلمسة تقنية حديثة.",
+    "quickLinks": "روابط سريعة",
+    "about": "تعرف علينا",
+    "privacy": "سياسة الخصوصية",
+    "terms": "الشروط والأحكام",
+    "contact": "اتصل بنا",
+    "projects": "المشاريع",
+    "newCapital": "مشاريع العاصمة الإدارية الجديدة",
+    "newAlamein": "مشاريع العالمين الجديدة",
+    "villasForSale": "فلل للبيع",
+    "apartmentsForSale": "شقق تمليك",
+    "newsletter": "النشرة البريدية",
+    "newsletterText": "اشترك لتصلك أحدث المشاريع والعروض العقارية حصرياً.",
+    "emailPlaceholder": "بريدك الإلكتروني",
+    "subscribe": "اشترك",
+    "copyright": "© 2026 جميع الحقوق محفوظة عقار رود ."
   }
 }

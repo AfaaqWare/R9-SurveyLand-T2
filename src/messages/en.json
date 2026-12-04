@@ -1,4 +1,9 @@
 {
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
   "ui-state": {
     "empty": {
       "default": "There is no data to display."
@@ -67,6 +72,59 @@
       "properties": "Available properties",
       "projects": "Exclusive projects",
       "partners": "Certified partners"
+    }
+  },
+  "navbar": {
+    "logoAlt": "Aqar Road",
+    "home": "Home",
+    "properties": "Properties",
+    "projects": "Projects",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "appointments": "Book an Appointment",
+    "login": "Log In",
+    "addProperty": "Add Property"
+  },
+  "footer": {
+    "logoAlt": "Aqaar Road logo",
+    "brandName": "Aqaar Road",
+    "description": "The most trusted real estate platform in Egypt and the Middle East, offering integrated residential and investment solutions with a modern technical touch.",
+    "quickLinks": "Quick Links",
+    "about": "About Us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "contact": "Contact Us",
+    "projects": "Projects",
+    "newCapital": "New Administrative Capital Projects",
+    "newAlamein": "New Alamein Projects",
+    "villasForSale": "Villas for Sale",
+    "apartmentsForSale": "Apartments for Sale",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to get the latest projects and exclusive real estate offers.",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "copyright": "© 2026 All rights reserved Aqar Road."
+  },
+  "guest": {
+    "about": {
+      "hero": {
+        "title1": "Reshaping the",
+        "title2": "real estate search experience in Egypt",
+        "description1": "Our goal: for every Egyptian to find their dream home easily and safely.",
+        "description2": "Today we are proud to serve more than 120,000 users every month.",
+        "stats": {
+          "activeUsers": "Active users",
+          "listedProperties": "Listed properties",
+          "realEstateAgents": "Real estate agents",
+          "yearsExperience": "Years of experience"
+        }
+      },
+      "contact": {
+        "title": "Are You Ready to Start Your Real Estate Journey?",
+        "description": "Join thousands of property seekers and advertisers on Aqar Road today",
+        "addProperty": "List Your Property for Free",
+        "contactUs": "Contact Us"
+      }
     }
   }
 }
