@@ -4,7 +4,7 @@ interface TitleProps {
   children?: React.ReactNode;
   size?: "sm" | "md" | "lg" ;
   center?: boolean;
-  variant?: "primary" | "secondary" ;
+  variant?: "primary" | "secondary" | "white";
   className?: string;
 }
 
@@ -24,6 +24,7 @@ export default function Title({
   const variants = {
     primary: "ds-text-blue-dark",
     secondary: "ds-text-gold-dark",
+    white: "ds-text-panel"
   };
   return (
     <h2
@@ -32,6 +33,7 @@ export default function Title({
         variants[variant],
         center ? "text-center" : "",
         className,
+        
       )}
     >
       {children}

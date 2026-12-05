@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 interface TextProps {
   as?: React.ElementType;
   size?: "xs" | "sm" | "base" | "md" | "lg" | "xl";
-  color?: "primary" | "secondary" | "disabled" | "success" | "error" | "white";
+  color?: "primary" | "secondary" | "disabled" | "success" | "error" | "white" | "main" |"gray";
   weight?: "regular" | "medium" | "bold" | "extrabold";
   align?: "left" | "center" | "right";
   className?: string;
@@ -35,6 +35,8 @@ const colorStyles = {
   success: "ds-text-success",
   error: "ds-text-error",
   white: "text-white",
+  main:"ds-text-primary-brand",
+  gray:"ds-text-primary-500"
 };
 
 export default function Text({
