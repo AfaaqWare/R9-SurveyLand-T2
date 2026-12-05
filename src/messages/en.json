@@ -21,6 +21,59 @@
       "backHome": "Back to home"
     }
   },
+  "Home": {
+    "hero": {
+      "imageAlt": "Modern villa with glass facades and a garden lit at sunset",
+      "badge": "Egypt's leading real estate platform",
+      "description": "A complete property search experience that combines advanced technology with local expertise to help you find the perfect place.",
+      "titleLine1": "Discover your next home in the heart of",
+      "titleLine2": "Egypt"
+    },
+    "search": {
+      "formLabel": "Property search",
+      "tablistLabel": "Search type",
+      "cityPlaceholder": "City, neighborhood",
+      "propertyType": "Property type",
+      "budget": "Budget",
+      "submit": "Search",
+      "summaryTitle": "Search summary",
+      "close": "Close",
+      "previewNote": "This is an interactive search preview. No property database is connected.",
+      "tabs": {
+        "buy": "Buy",
+        "rent": "Rent",
+        "sell": "Sell",
+        "newProjects": "New projects"
+      },
+      "types": {
+        "apartment": "Apartment",
+        "villa": "Villa",
+        "townhouse": "Townhouse",
+        "office": "Office",
+        "land": "Land"
+      },
+      "budgets": {
+        "buyUnder2m": "Under EGP 2M",
+        "buy2to5m": "EGP 2M – 5M",
+        "buy5to10m": "EGP 5M – 10M",
+        "buyOver10m": "Over EGP 10M",
+        "rentUnder10k": "Under EGP 10,000 / month",
+        "rent10to25k": "EGP 10,000 – 25,000",
+        "rentOver25k": "Over EGP 25,000"
+      },
+      "all": {
+        "cities": "All cities",
+        "types": "All property types",
+        "budgets": "All budgets"
+      }
+    },
+    "stats": {
+      "label": "The platform in numbers",
+      "properties": "Available properties",
+      "projects": "Exclusive projects",
+      "partners": "Certified partners"
+    }
+  },
   "navbar": {
     "logoAlt": "Aqar Road",
     "home": "Home",

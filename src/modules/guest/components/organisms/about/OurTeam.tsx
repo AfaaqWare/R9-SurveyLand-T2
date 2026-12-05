@@ -1,6 +1,6 @@
 import Text from "@/shared/components/atoms/Text";
 import Title from "@/shared/components/atoms/Title";
-import OurTeamBox from "../molecules/OurTeamBox";
+import OurTeamBox from "../../molecules/OurTeamBox";
 import team1 from "@/assets/images/team1.svg"
 import team2 from "@/assets/images/team2.svg"
 import team3 from "@/assets/images/team3.svg"
