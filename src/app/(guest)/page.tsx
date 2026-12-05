@@ -1,5 +1,5 @@
 import PartnersSection from "@/modules/guest/components/organisms/PartnersSection";
-import TestimonialsSection from "@/modules/guest/components/organisms/testimonials-section";
+import TestimonialsSection from "@/modules/guest/components/organisms/TestimonialsSection";
 
 export default function Home() {
   return (

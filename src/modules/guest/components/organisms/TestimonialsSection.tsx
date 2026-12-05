@@ -1,35 +1,13 @@
 
-import TestimonialCard from "../molecules/testimonial-card";
+import TestimonialCard from "../molecules/TestimonialCard";
 import { Button } from "@/shared/components/ui/button";
-import type { Testimonial } from "@/modules/guest/types/testimonial";
+import { getTestimonials } from "@/modules/guest/utils/testimonials";
 import { useTranslations } from "next-intl";
 
 
 export default function TestimonialsSection() {
   const t = useTranslations("guest.home.testimonials");
-  const testimonials: Testimonial[] = [
-  {
-    id: 1,
-    name: t("reviews.ahmed.name"),
-    image: "/assets/images/testimonials/ahmed.png",
-    rating: 5,
-    comment: t("reviews.ahmed.comment"),
-  },
-  {
-    id: 2,
-    name: t("reviews.abdullah.name"),
-    image: "/assets/images/testimonials/abdullah.png",
-    rating: 5,
-    comment: t("reviews.abdullah.comment"),
-  },
-  {
-    id: 3,
-    name: t("reviews.azza.name"),
-    image: "/assets/images/testimonials/azza.png",
-    rating: 5,
-    comment: t("reviews.azza.comment"),
-  },
-];
+  const testimonials = getTestimonials(t);
   return (
     <section className="w-full bg-(--gold-light) pt-7 pb-[46px]">
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-12">
