@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 
 export default async function HeroIntro() {
-  const t = await getTranslations('Home.hero');
+  const t = await getTranslations('guest.home.hero');
 
   return (
     <div className="flex w-[90%] max-w-[708px] flex-col items-center gap-2 rounded-md border border-white/15 bg-blue-dark/65 px-4 py-5 text-center md:w-[49%] md:px-[1.9vw] md:py-[1.4vw]">

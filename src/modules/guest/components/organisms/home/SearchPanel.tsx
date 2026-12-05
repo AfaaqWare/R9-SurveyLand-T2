@@ -2,8 +2,8 @@
 
 import { useState, type FormEvent } from 'react';
 import { ChevronDown, House, MapPin, Wallet, type LucideIcon } from 'lucide-react';
-import Button from '../../atoms/home/hero/HeroButton';
-import { BUY_BUDGETS, PROPERTY_TYPES, RENT_BUDGETS, TABS, type Tab } from '@/modules/guest/utils/heroData';
+import Button from '../../atoms/home/HeroButton';
+import { BUY_BUDGETS, PROPERTY_TYPES, RENT_BUDGETS, TABS, type Tab } from '@/modules/guest/utils/data';
 import { useTranslations } from 'next-intl';
 
 {/* Styles for the search panel */ }
@@ -29,7 +29,7 @@ function Select({ icon: Icon, label, options, value, onChange }: SelectProps) {
 }
 
 export default function SearchPanel() {
-  const t = useTranslations('Home.search');
+  const t = useTranslations('guest.home.search');
   const [tab, setTab] = useState<Tab>(TABS[0]);
   const [city, setCity] = useState('');
   const [type, setType] = useState('');

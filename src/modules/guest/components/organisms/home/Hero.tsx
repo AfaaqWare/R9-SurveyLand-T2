@@ -1,9 +1,10 @@
 import Image from 'next/image';
+import { HeroBackground } from '@/assets/images/images';
 import HeroIntro from '../../molecules/home/HeroIntro';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Hero() {
-  const t = await getTranslations('Home.hero');
+  const t = await getTranslations('guest.home.hero');
 
   return (
     <section
@@ -11,7 +12,7 @@ export default async function Hero() {
       className="relative isolate flex min-h-[480px] flex-col items-center gap-6 bg-blue-dark pt-10 pb-24 md:aspect-[2.6/1] md:min-h-0 md:pt-[4.6vw] md:pb-0"
     >
       <Image
-        src="/assets/images/hero-background.jpg"
+        src={HeroBackground}
         alt={t('imageAlt')}
         fill
         priority
