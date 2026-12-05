@@ -1,5 +1,5 @@
 import { Plus, X } from "lucide-react";
-import Text from "../atoms/Text";
+import Text from "../../../../shared/components/atoms/Text";
 
 interface Props {
   text: string;
