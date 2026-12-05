@@ -53,6 +53,12 @@
     "copyright": "© 2026 All rights reserved Aqar Road."
   },
   "guest": {
+        "home": {
+      "partners": {
+        "title": "Our Partners",
+        "description": "Our success partners and the largest real estate developers in the Republic of Egypt"
+      }
+    },
     "about": {
       "hero": {
         "title1": "Reshaping the",

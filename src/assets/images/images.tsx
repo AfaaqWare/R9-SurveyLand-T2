@@ -5,7 +5,16 @@ import team3 from "./team3.svg"
 import team4 from "./team4.svg"
 import team5 from "./team5.svg"
 import Rectangle from "../images/Rectangle 4209.png";
-
+import partner from "@/assets/images/partners/partner.png"
+import partner2 from "@/assets/images/partners/partenr2.png"
+import partner3 from "@/assets/images/partners/partenr3.png"
+import partner4 from "@/assets/images/partners/partner4.png"
+import partner5 from "@/assets/images/partners/partner5.png"
+import partner6 from "@/assets/images/partners/partner6.png"
+import partner7 from "@/assets/images/partners/partner7.png"
+import partner8 from "@/assets/images/partners/partner8.png"
+import partner9 from "@/assets/images/partners/partner9.png"
+import partner10 from "@/assets/images/partners/partner10.png"
 
 export{
   team1,
@@ -14,4 +23,14 @@ export{
   team4,
   team5,
   Rectangle,
+  partner,
+  partner2,
+  partner3,
+  partner4,
+  partner5,
+  partner6,
+  partner7,
+  partner8,
+  partner9,
+  partner10
 }

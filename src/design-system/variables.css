@@ -61,8 +61,9 @@
   --color-blue-dark-hover: var(--blue-dark-hover);
   --color-blue-dark-active: var(--blue-dark-active);
   --color-gold-dark: var(--gold-dark);
-  --color-gold-dark-hover: var(--gold-dark-hover);
+  --color-gold-dark: var(--gold-dark-hover);
   --color-gold-dark-active: var(--gold-dark-active);
+  --color-bg-gold: var(--gold-light-hover);
 
 
 
