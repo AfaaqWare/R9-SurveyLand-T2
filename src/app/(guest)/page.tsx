@@ -1,6 +1,9 @@
+import UserPath from "@/modules/guest/components/organisms/UserPath";
+
 export default function Home() {
   return (
-    <div className="flex flex-1 items-center justify-center bg-background px-6 text-center text-foreground">
+<>
+	<div className="flex flex-1 items-center justify-center bg-background px-6 text-center text-foreground">
 			<p className="text-2xl font-medium">Hi Team 👋
 				<br />
 				This is the
@@ -8,5 +11,9 @@ export default function Home() {
 				Project
 			</p>
     </div>
+	<div>
+		<UserPath/>
+	</div>
+</>
   )
 }
