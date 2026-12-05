@@ -25,7 +25,9 @@ export function Marquee({
             {...props}
             className={cn(
                 "group flex overflow-hidden gap-(--gap) [--duration:40s] [--gap:1rem]",
-                vertical ? "flex-col" : "flex-row",
+                vertical
+                    ? "flex-col"
+                    : "ltr:flex-row rtl:flex-row-reverse",
                 pauseOnHover && "pause-on-hover",
                 className
             )}
