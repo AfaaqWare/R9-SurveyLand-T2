@@ -5,6 +5,9 @@ import team3 from "./team3.svg"
 import team4 from "./team4.svg"
 import team5 from "./team5.svg"
 import Rectangle from "../images/Rectangle 4209.png";
+import ahmed from "@/assets/images/ahmed.png";
+import abdullah from "@/assets/images/abdullah.png";
+import azza from "@/assets/images/azza.png";
 
 
 export{
@@ -14,4 +17,7 @@ export{
   team4,
   team5,
   Rectangle,
+  ahmed,
+  abdullah,
+  azza,
 }

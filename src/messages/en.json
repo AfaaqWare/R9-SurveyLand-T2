@@ -53,6 +53,30 @@
     "copyright": "© 2026 All rights reserved Aqar Road."
   },
   "guest": {
+
+"home": {
+  "testimonials": {
+    "title": "User Testimonials",
+    "description": "Real reviews from people who used the platform to find a property",
+    "writeReview": "Write a Review",
+    "ratingLabel": "Rating: {rating} out of 5 stars",
+    "reviews": {
+      "ahmed": {
+        "name": "Ahmed Mohamed",
+        "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+      },
+      "abdullah": {
+        "name": "Abdullah Ahmed",
+        "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+      },
+      "azza": {
+        "name": "Azza Al Washahi",
+        "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+      }
+    }
+  }
+},
+
     "about": {
       "hero": {
         "title1": "Reshaping the",
