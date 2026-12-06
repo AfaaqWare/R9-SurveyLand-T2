@@ -30,18 +30,18 @@ export default function PageHero({
 
         <div className="hero-content absolute inset-0 flex justify-center items-center flex-col gap-5 px-4">
           {badge && (
-            <div className="bg-[#353329] px-4 py-2 rounded-xl border border-[#938452]">
-              <p className="text-[#938452] text-sm">{badge}</p>
+            <div className="ds-bg-hero-badge px-4 py-2 rounded-xl border ds-border-gold-active">
+              <p className="ds-text-gold-active text-medium">{badge}</p>
             </div>
           )}
 
           <h1 className="text-white font-bold text-xl text-center">{title}</h1>
 
-          <p className="text-white text-center text-medium max-w-[400px] leading-7">
+          <p className="text-white text-center text-medium font-medium max-w-100 leading-7">
             {description}
           </p>
 
-          {note && <span className="text-[#B9A666] text-xs mt-3">{note}</span>}
+          {note && <span className="ds-text-primary-brand text-medium mt-3">{note}</span>}
         </div>
       </div>
     </main>

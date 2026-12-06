@@ -1,5 +1,5 @@
 import { ClipboardList } from "lucide-react";
-import Privacycontainer from "../atoms/privacycontainer";
+import Privacycontainer from "./privacycontainer";
 
 export default function PrivacyDetails() {
   return (
@@ -11,7 +11,7 @@ export default function PrivacyDetails() {
 
       <Privacycontainer title="userRights" />
       <Privacycontainer title="cookies" />
-      <Privacycontainer title="dataCollection" icon={<ClipboardList className="h-4 w-4 text-[#B9A666]" />} />
+      <Privacycontainer title="dataCollection" icon={<ClipboardList className="h-4 w-4 ds-text-primary-brand" />} />
       <Privacycontainer title="retention" />
     </div>
   );

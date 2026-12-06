@@ -10,10 +10,10 @@ export default function Privacycontainer({ title, icon }: Props) {
   const t = useTranslations("privacy");
 
   return (
-    <div className="flex items-center gap-2 rounded-lg border border-[#E4D6A8] bg-[#F4EFE6] px-4 py-3 text-sm text-[#1C2638]">
-       {icon}
-      <h3>{t(title)}</h3>
-     
+    <div className="flex items-center gap-2 rounded-lg border ds-border-chip ds-bg-chip px-4 py-3 text-sm ds-text-blue-dark">
+     {icon}
+      <h3 className="text-medium font-medium">{t(title)}</h3>
+      
     </div>
   );
 }
