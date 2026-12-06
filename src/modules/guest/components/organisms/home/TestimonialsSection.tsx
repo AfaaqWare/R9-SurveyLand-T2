@@ -1,5 +1,5 @@
 
-import TestimonialCard from "../molecules/TestimonialCard";
+import TestimonialCard from "../../molecules/home/TestimonialCard";
 import { Button } from "@/shared/components/ui/button";
 import { getTestimonials } from "@/modules/guest/utils/testimonials";
 import { useTranslations } from "next-intl";

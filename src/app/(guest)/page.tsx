@@ -1,9 +1,9 @@
 import Hero from "@/modules/guest/components/organisms/home/Hero";
 import SearchPanel from "@/modules/guest/components/organisms/home/SearchPanel";
 import StatsSection from "@/modules/guest/components/organisms/home/StatsSection";
-import MapSection from "@/modules/guest/components/organisms/map-section/MapSection";
+import MapSection from "@/modules/guest/components/organisms/home/MapSection";
 import PartnersSection from "@/modules/guest/components/organisms/home/PartnersSection";
-import TestimonialsSection from "@/modules/guest/components/organisms/TestimonialsSection";
+import TestimonialsSection from "@/modules/guest/components/organisms/home/TestimonialsSection";
 
 export default function Home() {
 	return (
