@@ -104,6 +104,37 @@
         "properties": "Available properties",
         "projects": "Exclusive projects",
         "partners": "Certified partners"
+      },
+      "mapsection": {
+        "badge": "New & Exclusive",
+        "title": "Search with the Interactive Map",
+        "description": "Discover promising neighborhoods and compare prices in your favorite areas using our smart, real-time updated map.",
+        "locationTitle": "Precise Location Detection",
+        "locationDescription": "Find nearby services such as schools and hospitals",
+        "analyticsTitle": "Neighborhood Price Analytics",
+        "analyticsDescription": "A chart showing price per square meter trends in each neighborhood.",
+        "button": "Enable Location",
+        "imageAlt": "Interactive Map Search"
+      },
+      "testimonials": {
+        "title": "User Testimonials",
+        "description": "Real reviews from people who used the platform to find a property",
+        "writeReview": "Write a Review",
+        "ratingLabel": "Rating: {rating} out of 5 stars",
+        "reviews": {
+          "ahmed": {
+            "name": "Ahmed Mohamed",
+            "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+          },
+          "abdullah": {
+            "name": "Abdullah Ahmed",
+            "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+          },
+          "azza": {
+            "name": "Azza Al Washahi",
+            "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+          }
+        }
       }
     },
     "about": {
@@ -125,6 +156,25 @@
         "addProperty": "List Your Property for Free",
         "contactUs": "Contact Us"
       }
+    }
+  },
+  "privacyPolicy": {
+    "bottomSection": {
+      "title1": "📋 Data We Collect",
+      "title2": "⚙️ How We Use Your Data",
+      "title3": "🤝 Data Sharing",
+      "title4": "🔒 Data Protection & Security",
+      "title5": "⚖️ Your Data Rights",
+      "title6": "🍪 Cookies",
+      "title7": "📅 Data Retention Period"
+    },
+    "dataRights": {
+      "title": "Exercise Your Data Rights",
+      "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
+      "downloadButton": "Request My Data",
+      "deleteButton": "Request Data Deletion",
+       "text": "To get in touch regarding the privacy policy :",
+      "email": "privacy@aqarroad.com"
     }
   }
 }
