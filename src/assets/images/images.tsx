@@ -9,6 +9,9 @@ import mapSectionImage from '@/assets/images/map-section.jpg'
 import ahmed from "@/assets/images/ahmed.png";
 import abdullah from "@/assets/images/abdullah.png";
 import azza from "@/assets/images/azza.png";
+import aboutHero from "@/assets/images/about-hero.jpg";
+import footerIcon from "@/assets/images/footericon.svg";
+import navIcon from "@/assets/images/navicon.svg";
 
 
 export{
@@ -22,4 +25,7 @@ export{
   ahmed,
   abdullah,
   azza,
+  aboutHero,
+  footerIcon,
+  navIcon,
 }

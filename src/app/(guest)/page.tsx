@@ -4,7 +4,7 @@ import TestimonialsSection from "@/modules/guest/components/organisms/Testimonia
 
 export default function Home() {
 	return (
-		<div className="flex justify-center items-center min-h-screen bg-background">
+		<div className="flex flex-col justify-center items-center min-h-screen bg-background">
       <MapSection/>
 			<PartnersSection />
       <TestimonialsSection />
