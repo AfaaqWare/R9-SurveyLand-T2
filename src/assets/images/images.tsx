@@ -24,6 +24,9 @@ import ahmed from "@/assets/images/ahmed.png";
 import abdullah from "@/assets/images/abdullah.png";
 import azza from "@/assets/images/azza.png";
 import aboutHero from "@/assets/images/about-hero.jpg";
+import path1 from '@/assets/images/UserPath/path1.png'
+import path2 from '@/assets/images/UserPath/path2.png'
+import path3 from '@/assets/images/UserPath/path3.png'
 
 export{
   team1,
@@ -50,4 +53,7 @@ export{
   aboutHero,
   footerIcon,
   navIcon,
+  path1,
+  path2,
+  path3
 }

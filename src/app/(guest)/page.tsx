@@ -4,6 +4,7 @@ import StatsSection from "@/modules/guest/components/organisms/home/StatsSection
 import MapSection from "@/modules/guest/components/organisms/home/MapSection";
 import PartnersSection from "@/modules/guest/components/organisms/home/PartnersSection";
 import TestimonialsSection from "@/modules/guest/components/organisms/home/TestimonialsSection";
+import UserPath from "@/modules/guest/components/organisms/home/UserPath";
 
 export default function Home() {
 	return (
@@ -13,6 +14,7 @@ export default function Home() {
 				<SearchPanel />
 				<StatsSection />
 			</div>
+			<UserPath/>
       <MapSection/>
 			<PartnersSection />
       <TestimonialsSection />
