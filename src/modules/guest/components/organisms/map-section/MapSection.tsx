@@ -4,7 +4,7 @@ import { TrendingUp, Navigation } from "lucide-react";
 import { mapSectionImage } from "@/assets/images/images";
 import { useTranslations } from "next-intl";
 export default function MapSection() {
-  const t = useTranslations("mapsection");
+  const t = useTranslations("guest.home.mapsection");
   return (
     <section className="px-4 md:px-10 py-5">
       <div className="flex flex-col md:flex-row items-center gap-4 rounded-2xl bg-[#f5f2e8] p-6 md:p-10">
