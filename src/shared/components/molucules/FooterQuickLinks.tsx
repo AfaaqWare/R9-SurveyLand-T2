@@ -17,16 +17,24 @@ export default function FooterQuickLinks() {
 
       <ul className="flex flex-col gap-2">
         <li>
-          <Link href="" className={linkStyle}>{t("about")}</Link>
+          <Link href="" className={linkStyle}>
+            {t("about")}
+          </Link>
         </li>
         <li>
-          <Link href="" className={linkStyle}>{t("privacy")}</Link>
+          <Link href="/privacy-policy" className={linkStyle}>
+            {t("privacy")}
+          </Link>
         </li>
         <li>
-          <Link href="" className={linkStyle}>{t("terms")}</Link>
+          <Link href="" className={linkStyle}>
+            {t("terms")}
+          </Link>
         </li>
         <li>
-          <Link href="" className={linkStyle}>{t("contact")}</Link>
+          <Link href="" className={linkStyle}>
+            {t("contact")}
+          </Link>
         </li>
       </ul>
     </div>

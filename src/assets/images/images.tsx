@@ -1,4 +1,7 @@
 // Import and export shared image assets from this module.
+// Layouts
+import footerIcon from "@/assets/images/footericon.svg";
+import navIcon from "@/assets/images/navicon.svg";
 import team1 from "./team1.svg"
 import team2 from "./team2.svg"
 import team3 from "./team3.svg"
@@ -15,6 +18,12 @@ import partner7 from "@/assets/images/partners/partner7.png"
 import partner8 from "@/assets/images/partners/partner8.png"
 import partner9 from "@/assets/images/partners/partner9.png"
 import partner10 from "@/assets/images/partners/partner10.png"
+import HeroBackground from "../images/hero-background.jpg";
+import mapSectionImage from '@/assets/images/map-section.jpg'
+import ahmed from "@/assets/images/ahmed.png";
+import abdullah from "@/assets/images/abdullah.png";
+import azza from "@/assets/images/azza.png";
+import aboutHero from "@/assets/images/about-hero.jpg";
 
 export{
   team1,
@@ -32,5 +41,13 @@ export{
   partner7,
   partner8,
   partner9,
-  partner10
+  partner10,
+  HeroBackground,
+  mapSectionImage,
+  ahmed,
+  abdullah,
+  azza,
+  aboutHero,
+  footerIcon,
+  navIcon,
 }

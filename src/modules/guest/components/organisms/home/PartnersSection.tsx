@@ -1,7 +1,7 @@
 
 import { Marquee } from "@/shared/components/grootstudio/marquee";
 import Image from "next/image";
-import { PartnersLogos } from "../../utils/PartnersLogos";
+import { PartnersLogos } from "../../../utils/PartnersLogos";
 import { getTranslations } from "next-intl/server";
 
 export default async function PartnersSection() {

@@ -1,15 +1,16 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import { useTranslations } from "next-intl";
+import { aboutHero } from "@/assets/images/images";
 import { cn } from "@/lib/utils";
 import { STATS } from "@/modules/guest/utils/data";
 
 interface AboutHeroProps {
-  imageSrc?: string;
+  imageSrc?: string | StaticImageData;
   className?: string;
 }
 
 export default function AboutHero({
-  imageSrc = "/assets/images/about-hero.jpg",
+  imageSrc = aboutHero,
   className,
 }: AboutHeroProps) {
   const t = useTranslations("guest.about.hero");
