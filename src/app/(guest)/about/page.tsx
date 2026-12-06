@@ -1,11 +1,13 @@
 import AboutContact from "@/modules/guest/components/organisms/AboutContact";
 import AboutHero from "@/modules/guest/components/organisms/AboutHero";
-import OurTeam from '@/modules/guest/components/organisms/OurTeam';
+import OurTeam from "@/modules/guest/components/organisms/OurTeam";
+import FeaturesSection from "@/shared/components/organisms/FeaturesSection";
 
 export default function AboutPage() {
   return (
     <main className="w-full">
       <AboutHero />
+      <FeaturesSection />
       <OurTeam />
       <AboutContact />
     </main>

@@ -73,5 +73,26 @@
         "contactUs": "Contact Us"
       }
     }
+  },
+  "privacyPolicy": {
+    "bottomSection": {
+      "title1": "📋 Data We Collect",
+      "title2": "⚙️ How We Use Your Data",
+      "title3": "🤝 Data Sharing",
+      "title4": "🔒 Data Protection & Security",
+      "title5": "⚖️ Your Data Rights",
+      "title6": "🍪 Cookies",
+      "title7": "📅 Data Retention Period"
+    },
+    "dataRights": {
+      "title": "Exercise Your Data Rights",
+      "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
+      "downloadButton": "Request My Data",
+      "deleteButton": "Request Data Deletion",
+       "text": "To get in touch regarding the privacy policy :",
+      "email": "privacy@aqarroad.com"
+    }
+ 
+
   }
 }
