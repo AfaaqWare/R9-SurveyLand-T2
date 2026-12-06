@@ -1,4 +1,4 @@
-import { images } from "@/assets/images/images";
+import { Rectangle } from "@/assets/images/images";
 import Card from "@/shared/components/molucules/Card";
 import Image from "next/image";
 
@@ -19,7 +19,7 @@ function FeaturesSection() {
           </div>
           <div className="lg:col-span-4 relative min-h-80   lg:min-h-full">
             <Image
-              src={images.Rectangle}
+              src={Rectangle}
               alt="مباني سكنية"
               fill
               className="object-cover"

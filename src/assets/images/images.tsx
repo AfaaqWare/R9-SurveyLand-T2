@@ -6,6 +6,10 @@ import team4 from "./team4.svg"
 import team5 from "./team5.svg"
 import Rectangle from "../images/Rectangle 4209.png";
 import mapSectionImage from '@/assets/images/map-section.jpg'
+import ahmed from "@/assets/images/ahmed.png";
+import abdullah from "@/assets/images/abdullah.png";
+import azza from "@/assets/images/azza.png";
+
 
 export{
   team1,
@@ -15,4 +19,7 @@ export{
   team5,
   Rectangle,
   mapSectionImage,
+  ahmed,
+  abdullah,
+  azza,
 }

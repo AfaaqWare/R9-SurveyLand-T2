@@ -1,10 +1,15 @@
-import OurTeam from '@/modules/guest/components/organisms/OurTeam';
-import React from 'react'
+import AboutContact from "@/modules/guest/components/organisms/AboutContact";
+import AboutHero from "@/modules/guest/components/organisms/AboutHero";
+import OurTeam from "@/modules/guest/components/organisms/OurTeam";
+import FeaturesSection from "@/shared/components/organisms/FeaturesSection";
 
-export default function page() {
+export default function AboutPage() {
   return (
-    <div>
-        <OurTeam/>
-    </div>
-  )
+    <main className="w-full">
+      <AboutHero />
+      <FeaturesSection />
+      <OurTeam />
+      <AboutContact />
+    </main>
+  );
 }
