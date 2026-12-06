@@ -7,7 +7,7 @@ import TestimonialsSection from "@/modules/guest/components/organisms/home/Testi
 
 export default function Home() {
 	return (
-		<div className="flex flex-col justify-center items-center bg-background overflow-x-hidden">
+		<div className="flex w-full flex-col bg-background overflow-x-hidden">
 			<Hero />
 			<div className="relative mx-auto -mt-16 w-[90%] max-w-[1240px] md:-mt-[8.6vw]">
 				<SearchPanel />
