@@ -1,7 +1,7 @@
 
 import { Marquee } from "@/shared/components/grootstudio/marquee";
 import Image from "next/image";
-import { PartnersLogos } from "../../utils/PartnersLogos";
+import { PartnersLogos } from "../../../utils/PartnersLogos";
 
 export default function PartnersSection() {
     return (
