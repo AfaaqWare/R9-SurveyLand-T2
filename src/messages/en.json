@@ -54,6 +54,10 @@
   },
   "guest": {
     "home": {
+      "partners": {
+        "title": "Our Partners",
+        "description": "Our success partners and the largest real estate developers in the Republic of Egypt"
+      },
       "hero": {
         "imageAlt": "Modern villa with glass facades and a garden lit at sunset",
         "badge": "Egypt's leading real estate platform",

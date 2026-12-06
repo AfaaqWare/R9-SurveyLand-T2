@@ -32,7 +32,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser. The page hot-reloads as you edit `src/app/page.tsx`.
+Open [http://localhost:3000](http://localhost:3000) in your browser. The page hot-reloads as you edit `src/app/(guest)/page.tsx`.
 
 ### Scripts
 
@@ -47,9 +47,12 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. The page ho
 
 ```
 src/
-├── app/                        # App Router: routes, layout, global styles
-│   ├── (auth)/                 # Auth routes (signin, signup)
-│   ├── (guest)/                # Public routes (home, listings)
+├── app/                        # App Router: route groups, layout, global styles
+│   ├── (auth)/                 # Route group: authentication
+│   │   └── signin/             #   /signin        → signin/page.tsx
+│   ├── (guest)/                # Route group: public site
+│   │   ├── page.tsx            #   /              (home)
+│   │   ├── route-name/         # Add your public routes here
 │   ├── layout.tsx              # Root layout (fonts, locale, RTL, providers)
 │   ├── globals.css             # Tailwind entry + base styles + ds-* utilities
 │   └── favicon.ico
@@ -63,14 +66,21 @@ src/
 ├── lib/
 │   └── utils.ts                # `cn()` class-merge helper
 ├── messages/                   # Translation catalogs (ar.json, en.json)
-├── modules/                    # One folder per module (API, components, hooks, types)
+├── modules/                    # One folder per feature module
+│   ├── auth/                   # Auth module (components, hooks, types, utils)
+│   └── guest/                  # Public-site module
+│       ├── components/         #   atoms/ · molecules/ · organisms/
+│       ├── hooks/
+│       ├── types/
+│       └── utils/
 ├── providers/                  # App-wide providers
 ├── shared/
 │   ├── components/
 │   │   ├── ui/                 # shadcn/ui primitives (button, direction, ...)
 │   │   ├── atoms/              # Smallest reusable building blocks
-│   │   ├── molecules/          # Compositions of atoms
-│   │   └── organisms/          # Larger, page-level compositions
+│   │   ├── molucules/          # Compositions of atoms
+│   │   ├── organisms/          # Larger, page-level compositions
+│   │   └── grootstudio/        # Third-party/ported components (marquee)
 │   ├── guards/                 # Route/access guards
 │   ├── hooks/                  # Shared React hooks
 │   ├── types/                  # Shared TypeScript types
@@ -80,6 +90,21 @@ src/
 ```
 
 Imports use the `@/*` alias, which resolves to `src/*` (configured in `tsconfig.json`).
+
+### Routes
+
+Routes are plain folders under `src/app/`, and every folder that should be reachable gets a `page.tsx`. To add a route, create a folder inside the route group that matches its audience:
+
+- `src/app/(guest)/` for public pages
+- `src/app/(auth)/` for authentication pages
+
+Group folders in parentheses are organizational only — they do not appear in the URL. A folder such as `privacy-policy/` becomes the path segment `/privacy-policy`, and nested folders create nested paths. Route-specific components live in the matching module's `components/` folder and are imported by the route's `page.tsx`.
+
+### File naming
+
+- Component files use **PascalCase** for `.tsx` files: `MapSection.tsx`, `TestimonialCard.tsx`.
+- Every other file uses **kebab-case**: hooks, utilities, types, config, and data files (`use-media-query.ts`, `map-section.ts`).
+- Route folders use **kebab-case** as well, since they become URL segments (`privacy-policy/`).
 
 ## Internationalization
 
@@ -110,7 +135,7 @@ Components are written to `src/shared/components/ui/`. For example, `button` and
 
 ### Theme tokens
 
-Color, radius, sidebar, chart, and project design tokens live in `src/styles/variables.css`. They are exposed to Tailwind through `@theme inline`, and `src/app/globals.css` only contains the Tailwind imports, base styles, and `ds-*` utilities. The main font family is **Cairo** (loaded with `next/font` and all variable weights).
+Color, radius, sidebar, chart, and project design tokens live in `src/design-system/variables.css`. They are exposed to Tailwind through `@theme inline`, and `src/app/globals.css` only contains the Tailwind imports, base styles, and `ds-*` utilities. The main font family is **Cairo** (loaded with `next/font` and all variable weights).
 
 ### Light only
 
@@ -128,7 +153,7 @@ To add a second locale later, move `lang`/`dir` to a per-locale layout and switc
 
 ## Modules
 
-Each folder under `src/modules/` is a self-contained piece of the app, such as `dashboard`, `responses`, or `auth`. A module can own its API calls, components, hooks, types, and utilities, keeping that piece isolated from the rest of the app.
+Each folder under `src/modules/` is a self-contained piece of the app, such as `guest` or `auth`. A module can own its API calls, components, hooks, types, and utilities, keeping that piece isolated from the rest of the app.
 
 ## Notes
 
