@@ -54,6 +54,31 @@
   },
   "guest": {
     "home": {
+      "ourteam": {
+        "title": "Our Team",
+        "description": "Minds driven by a passion for real estate and technology",
+        "members": {
+          "1": {
+            "name": "Nour El Hoda",
+            "role": "Marketing Manager"
+          },
+          "2": {
+            "name": "Mostafa Mohamed",
+            "role": "Production Manager"
+          },
+          "3": {
+            "name": "Karim Nabil",
+            "role": "Technology Manager"
+          },
+          "4": {
+            "name": "Sara Mansour",
+            "role": "Product Manager"
+          },
+          "5": {
+            "name": "Ahmed El Sharkawy",
+            "role": "Chief Executive Officer"
+          }
+      }
       "partners": {
         "title": "Our Partners",
         "description": "Our success partners and the largest real estate developers in the Republic of Egypt"
@@ -162,6 +187,45 @@
       }
     }
   },
+  "user":{
+    "notifications": {
+      "tabs": {
+        "messages": "Messages",
+        "notifications": "Notifications"
+      },
+      "verified": "Verified Account",
+      "items": {
+        "1": {
+          "title": "New Property Matches Your Search",
+          "text": "3-bedroom apartment in Nasr City — EGP 1,850,000. Matches your search criteria.",
+          "time": "10 minutes ago"
+        },
+        "2": {
+          "title": "Price Drop on a Saved Property",
+          "text": "A 3-bedroom apartment in New Cairo has dropped in price from EGP 4,200,000 to EGP 3,950,000.",
+          "time": "1 hour ago"
+        },
+        "3": {
+          "title": "Viewing Appointment Confirmed",
+          "text": "Your viewing appointment for an apartment in Mohandessin is confirmed for Sunday, August 24 at 3:00 PM.",
+          "time": "5 hours ago"
+        },
+        "4": {
+          "title": "New Properties in Your Area",
+          "text": "5 properties have been added in Al Rehab District based on your preferences.",
+          "time": "Yesterday, 9:30 PM"
+        },
+        "5": {
+          "title": "Property Under Review",
+          "text": "Your listing for an apartment in Heliopolis is under review. It will be published within 24 hours.",
+          "time": "Sunday, 3:40 PM"
+        },
+        "6": {
+          "title": "Account Verification Completed",
+          "text": "Your documents have been reviewed and your identity has been successfully verified. Your account is now verified.",
+          "time": "Sunday, 6:40 PM"
+        }
+      },
   "privacyPolicy": {
     "bottomSection": {
       "title1": "📋 Data We Collect",
@@ -189,8 +253,8 @@
       "offices": "offices",
       "resultsCount": "resultsCount"
     },
-  "EmptyProperties": {
-  "title": "No results found"
-}
-  }
-}
+	  "EmptyProperties": {
+		  "title": "No results found"
+		}
+  }}
+}}}
