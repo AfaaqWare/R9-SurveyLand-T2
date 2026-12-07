@@ -1,14 +1,39 @@
 // Import and export shared image assets from this module.
+
+// Layouts
+import footerIcon from "@/assets/images/footericon.svg";
+import navIcon from "@/assets/images/navicon.svg";
+// Our team
 import team1 from "./team1.svg"
 import team2 from "./team2.svg"
 import team3 from "./team3.svg"
 import team4 from "./team4.svg"
 import team5 from "./team5.svg"
 import Rectangle from "../images/Rectangle 4209.png";
+// Notifications
 import home from "./🏠.svg"
 import money from "./💰.svg"
 import calender from "./📅.svg"
 import setting from "./⚙️.svg"
+// Partners
+import partner from "@/assets/images/partners/partner.png"
+import partner2 from "@/assets/images/partners/partenr2.png"
+import partner3 from "@/assets/images/partners/partenr3.png"
+import partner4 from "@/assets/images/partners/partner4.png"
+import partner5 from "@/assets/images/partners/partner5.png"
+import partner6 from "@/assets/images/partners/partner6.png"
+import partner7 from "@/assets/images/partners/partner7.png"
+import partner8 from "@/assets/images/partners/partner8.png"
+import partner9 from "@/assets/images/partners/partner9.png"
+import partner10 from "@/assets/images/partners/partner10.png"
+// Home page
+import HeroBackground from "../images/hero-background.jpg";
+import mapSectionImage from '@/assets/images/map-section.jpg'
+import ahmed from "@/assets/images/ahmed.png";
+// Testimonials
+import abdullah from "@/assets/images/abdullah.png";
+import azza from "@/assets/images/azza.png";
+import aboutHero from "@/assets/images/about-hero.jpg";
 
 export{
   team1,
@@ -20,6 +45,23 @@ export{
   home,
   money,
   calender,
-  setting
-
+  setting,
+  partner,
+  partner2,
+  partner3,
+  partner4,
+  partner5,
+  partner6,
+  partner7,
+  partner8,
+  partner9,
+  partner10,
+  HeroBackground,
+  mapSectionImage,
+  ahmed,
+  abdullah,
+  azza,
+  aboutHero,
+  footerIcon,
+  navIcon,
 }
