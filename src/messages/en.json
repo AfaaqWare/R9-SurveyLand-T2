@@ -73,5 +73,33 @@
         "contactUs": "Contact Us"
       }
     }
+  },
+  "ourteam": {
+    "title": "Our Team",
+    "description": "Minds driven by a passion for real estate and technology",
+    "members": {
+      "1": {
+        "name": "Nour El Hoda",
+        "role": "Marketing Manager"
+      },
+      "2": {
+        "name": "Mostafa Mohamed",
+        "role": "Production Manager"
+      },
+      "3": {
+        "name": "Karim Nabil",
+        "role": "Technology Manager"
+      },
+      "4": {
+        "name": "Sara Mansour",
+        "role": "Product Manager"
+      },
+      "5": {
+        "name": "Ahmed El Sharkawy",
+        "role": "Chief Executive Officer"
+      }
+    }
   }
+
+
 }
