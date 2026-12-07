@@ -19,7 +19,7 @@ export default function Images({
 
   return (
     <div className={cn(baseClasses, className)}>
-      <Image src={src} alt={alt} quality={100} width={width} height={height} className="w-full h-auto object-cover" />
+      <Image src={src} alt={alt} quality={100} width={width} height={height} className="object-cover" />
     </div>
   );
 }
