@@ -7,7 +7,7 @@ interface props{
   title :string
 }
 export default function NotificationInfo({title}:props) {
-  const t=useTranslations("notifications")
+  const t=useTranslations("user.notifications")
   return (
     <div className="flex gap-3 sm:gap-4 md:gap-5 items-start">
       <div className="bg-gradient-to-r from-[#B9A666] to-[#6F643D] mt-1 sm:mt-2 w-9 h-9 sm:w-10 sm:h-10 md:w-12 md:h-12 shrink-0 rounded-full flex items-center justify-center">

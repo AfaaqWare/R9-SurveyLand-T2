@@ -1,7 +1,7 @@
 "use client"
 import { cn } from "@/lib/utils";
-import NotificationInfo from "@/modules/protected/components/molecules/NotificationInfo";
-import { NotificationData, NotificationsLinks } from "@/modules/protected/types/NotificationLinks";
+import NotificationInfo from "@/modules/user/components/molecules/NotificationInfo";
+import { NotificationData, NotificationsLinks } from "@/modules/user/utils/NotificationLinks";
 import { useState } from "react";
 import NotificationBox from "../molecules/NotificationBox";
 import Title from "@/shared/components/atoms/Title";
@@ -10,7 +10,7 @@ import { useTranslations } from "next-intl";
 
 export default function Notification() {
 
-  const t =useTranslations("notifications")
+  const t =useTranslations("user.notifications")
 
   const[active ,setActive]=useState("notifications")
   const [notification,setNotification]=useState(NotificationData)
