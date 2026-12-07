@@ -181,5 +181,18 @@
       "text": "للتواصل بشأن سياسة الخصوصية :",
       "email": "privacy@aqarroad.com"
     }
+  },
+  "Favorites":{
+    "PropertyFilters":{
+      "all": "الكل",
+  "apartments": "شقق",
+  "villas": "فلل",
+  "offices": "مكاتب",
+  "resultsCount": " من نتائج البحث"
+
+    },
+  "EmptyProperties": {
+  "title": "لا توجد نتائج"
+}
   }
 }
