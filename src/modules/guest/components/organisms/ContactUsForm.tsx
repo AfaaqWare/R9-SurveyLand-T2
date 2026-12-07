@@ -1,5 +1,11 @@
 "use client";
-import { useEffect, useState, type FormEvent } from "react";
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import emailjs from "@emailjs/browser";
 import { useLocale, useTranslations } from "next-intl";
 import { Input } from "@/shared/components/ui/input";
@@ -9,7 +15,7 @@ import { Button } from "@/shared/components/ui/button";
 const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ?? "";
 const TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ?? "";
 const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "";
-
+const QUEUE_KEY = "contact-form-queue";
 const fieldClass =
   "h-[42px] w-full rounded-xl border border-border bg-(--gold-light-hover) px-4 text-sm text-foreground shadow-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring";
 
@@ -25,15 +31,88 @@ const MESSAGE_TYPES = [
 ] as const;
 
 type MessageType = (typeof MESSAGE_TYPES)[number];
-type Status = "idle" | "sending" | "success" | "error";
+type Status = "idle" | "sending" | "success" | "queued" | "error";
+type EmailParams = Record<string, string>;
+type QueuedMessage = { id: string; params: EmailParams };
 
+function readQueue(): QueuedMessage[] {
+  try {
+    return JSON.parse(localStorage.getItem(QUEUE_KEY) ?? "[]");
+  } catch {
+    return [];
+  }
+}
+
+function writeQueue(items: QueuedMessage[]) {
+  localStorage.setItem(QUEUE_KEY, JSON.stringify(items));
+}
+
+function createId() {
+  if (typeof crypto !== "undefined" && "randomUUID" in crypto) {
+    return crypto.randomUUID();
+  }
+  return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+}
+
+function isNetworkError(error: unknown) {
+  if (typeof navigator !== "undefined" && !navigator.onLine) return true;
+  if (error instanceof TypeError) return true;
+  return (
+    typeof error === "object" &&
+    error !== null &&
+    "status" in error &&
+    (error as { status: number }).status === 0
+  );
+}
+
+function sendEmail(params: EmailParams) {
+  return emailjs.send(SERVICE_ID, TEMPLATE_ID, params, {
+    publicKey: PUBLIC_KEY,
+  });
+}
 export default function ContactUsForm() {
   const t = useTranslations("guest.contact.form");
   const locale = useLocale();
   const [status, setStatus] = useState<Status>("idle");
+  const flushingRef = useRef(false);
+
+  const flushQueue = useCallback(async () => {
+    if (flushingRef.current) return;
+    if (typeof navigator !== "undefined" && !navigator.onLine) return;
+
+    flushingRef.current = true;
+    let sent = 0;
+
+    try {
+      let next = readQueue();
+      while (next.length > 0) {
+        const current = next[0];
+        try {
+          await sendEmail(current.params);
+        } catch {
+          break;
+        }
+        // Re-read before writing so messages queued during this send are kept.
+        writeQueue(readQueue().filter((item) => item.id !== current.id));
+        sent += 1;
+        next = readQueue();
+      }
+    } finally {
+      flushingRef.current = false;
+    }
+
+    if (sent > 0) setStatus("success");
+  }, []);
 
   useEffect(() => {
-    if (status !== "success" && status !== "error") return;
+    flushQueue();
+    window.addEventListener("online", flushQueue);
+    return () => window.removeEventListener("online", flushQueue);
+  }, [flushQueue]);
+
+  useEffect(() => {
+    if (status !== "success" && status !== "queued" && status !== "error")
+      return;
 
     const timer = setTimeout(() => setStatus("idle"), 4000);
     return () => clearTimeout(timer);
@@ -45,28 +124,30 @@ export default function ContactUsForm() {
     const data = new FormData(form);
     const email = String(data.get("email") ?? "");
     const messageType = String(data.get("messageType") ?? "") as MessageType;
+    const params: EmailParams = {
+      from_name: String(data.get("name") ?? ""),
+      from_email: email,
+      reply_to: email,
+      phone: String(data.get("phone") ?? ""),
+      message_type: t(messageType),
+      message: String(data.get("message") ?? ""),
+    };
 
     setStatus("sending");
 
     try {
-      await emailjs.send(
-        SERVICE_ID,
-        TEMPLATE_ID,
-        {
-          from_name: String(data.get("name") ?? ""),
-          from_email: email,
-          reply_to: email,
-          phone: String(data.get("phone") ?? ""),
-          message_type: t(messageType),
-          message: String(data.get("message") ?? ""),
-        },
-        { publicKey: PUBLIC_KEY },
-      );
-
+      await sendEmail(params);
       form.reset();
       setStatus("success");
-    } catch {
-      setStatus("error");
+      flushQueue();
+    } catch (error) {
+      if (isNetworkError(error)) {
+        writeQueue([...readQueue(), { id: createId(), params }]);
+        form.reset();
+        setStatus("queued");
+      } else {
+        setStatus("error");
+      }
     }
   }
 
@@ -177,6 +258,11 @@ export default function ContactUsForm() {
             {status === "success" && (
               <p role="status" className="text-sm font-bold ds-text-success">
                 {t("success")}
+              </p>
+            )}
+            {status === "queued" && (
+              <p role="status" className="text-center text-sm font-bold text-blue-dark">
+                {t("queued")}
               </p>
             )}
             {status === "error" && (

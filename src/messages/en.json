@@ -63,7 +63,8 @@
         "submit": "Publish Ad",
         "sending": "Sending...",
         "success": "Your message has been sent successfully.",
-        "error": "Something went wrong. Please try again."
+        "error": "Something went wrong. Please try again.",
+        "queued": "Your message was saved and will be sent automatically when you're back online."
       },
       "info": {
         "phone": "Call Us",
