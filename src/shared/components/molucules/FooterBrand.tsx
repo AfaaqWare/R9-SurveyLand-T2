@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { footerIcon } from "@/assets/images/images";
 
 export default function FooterBrand() {
   const t = useTranslations("footer");
@@ -8,7 +9,7 @@ export default function FooterBrand() {
     <div className="logo-holder flex flex-col gap-3">
       <div className="icon-holder flex gap-[10px] items-center">
         <Image
-          src="/assets/images/footericon.svg"
+          src={footerIcon}
           alt={t("logoAlt")}
           className="object-contain"
           width={80}

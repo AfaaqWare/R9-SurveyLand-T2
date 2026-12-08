@@ -53,6 +53,120 @@
     "copyright": "© 2026 All rights reserved Aqar Road."
   },
   "guest": {
+    "home": {
+      "ourteam": {
+        "title": "Our Team",
+        "description": "Minds driven by a passion for real estate and technology",
+        "members": {
+          "1": {
+            "name": "Nour El Hoda",
+            "role": "Marketing Manager"
+          },
+          "2": {
+            "name": "Mostafa Mohamed",
+            "role": "Production Manager"
+          },
+          "3": {
+            "name": "Karim Nabil",
+            "role": "Technology Manager"
+          },
+          "4": {
+            "name": "Sara Mansour",
+            "role": "Product Manager"
+          },
+          "5": {
+            "name": "Ahmed El Sharkawy",
+            "role": "Chief Executive Officer"
+          }
+        }
+      },
+      "partners": {
+        "title": "Our Partners",
+        "description": "Our success partners and the largest real estate developers in the Republic of Egypt"
+      },
+      "hero": {
+        "imageAlt": "Modern villa with glass facades and a garden lit at sunset",
+        "badge": "Egypt's leading real estate platform",
+        "description": "A complete property search experience that combines advanced technology with local expertise to help you find the perfect place.",
+        "titleLine1": "Discover your next home in the heart of",
+        "titleLine2": "Egypt"
+      },
+      "search": {
+        "formLabel": "Property search",
+        "tablistLabel": "Search type",
+        "cityPlaceholder": "City, neighborhood",
+        "propertyType": "Property type",
+        "budget": "Budget",
+        "submit": "Search",
+        "summaryTitle": "Search summary",
+        "close": "Close",
+        "previewNote": "This is an interactive search preview. No property database is connected.",
+        "tabs": {
+          "buy": "Buy",
+          "rent": "Rent",
+          "sell": "Sell",
+          "newProjects": "New projects"
+        },
+        "types": {
+          "apartment": "Apartment",
+          "villa": "Villa",
+          "townhouse": "Townhouse",
+          "office": "Office",
+          "land": "Land"
+        },
+        "budgets": {
+          "buyUnder2m": "Under EGP 2M",
+          "buy2to5m": "EGP 2M – 5M",
+          "buy5to10m": "EGP 5M – 10M",
+          "buyOver10m": "Over EGP 10M",
+          "rentUnder10k": "Under EGP 10,000 / month",
+          "rent10to25k": "EGP 10,000 – 25,000",
+          "rentOver25k": "Over EGP 25,000"
+        },
+        "all": {
+          "cities": "All cities",
+          "types": "All property types",
+          "budgets": "All budgets"
+        }
+      },
+      "stats": {
+        "label": "The platform in numbers",
+        "properties": "Available properties",
+        "projects": "Exclusive projects",
+        "partners": "Certified partners"
+      },
+      "mapsection": {
+        "badge": "New & Exclusive",
+        "title": "Search with the Interactive Map",
+        "description": "Discover promising neighborhoods and compare prices in your favorite areas using our smart, real-time updated map.",
+        "locationTitle": "Precise Location Detection",
+        "locationDescription": "Find nearby services such as schools and hospitals",
+        "analyticsTitle": "Neighborhood Price Analytics",
+        "analyticsDescription": "A chart showing price per square meter trends in each neighborhood.",
+        "button": "Enable Location",
+        "imageAlt": "Interactive Map Search"
+      },
+      "testimonials": {
+        "title": "User Testimonials",
+        "description": "Real reviews from people who used the platform to find a property",
+        "writeReview": "Write a Review",
+        "ratingLabel": "Rating: {rating} out of 5 stars",
+        "reviews": {
+          "ahmed": {
+            "name": "Ahmed Mohamed",
+            "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+          },
+          "abdullah": {
+            "name": "Abdullah Ahmed",
+            "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+          },
+          "azza": {
+            "name": "Azza Al Washahi",
+            "comment": "I liked the recommendations section—I saved a list and followed up until the property viewing."
+          }
+        }
+      }
+    },
     "about": {
       "hero": {
         "title1": "Reshaping the",
@@ -65,6 +179,12 @@
           "realEstateAgents": "Real estate agents",
           "yearsExperience": "Years of experience"
         }
+      },
+      "contact": {
+        "title": "Are You Ready to Start Your Real Estate Journey?",
+        "description": "Join thousands of property seekers and advertisers on Aqar Road today",
+        "addProperty": "List Your Property for Free",
+        "contactUs": "Contact Us"
       }
     }
   },
@@ -85,5 +205,65 @@
     "retention": "Data Retention Period",
     "commitmentTitle": "Our Commitment to Your Privacy",
     "commitmentText": "Your privacy is not just a legal obligation for us — it is a core principle in how we work. We do not sell your data or share it except in the cases explicitly stated in this policy."
+  },
+  "user":{
+    "notifications": {
+      "tabs": {
+        "messages": "Messages",
+        "notifications": "Notifications"
+      },
+      "verified": "Verified Account",
+      "items": {
+        "1": {
+          "title": "New Property Matches Your Search",
+          "text": "3-bedroom apartment in Nasr City — EGP 1,850,000. Matches your search criteria.",
+          "time": "10 minutes ago"
+        },
+        "2": {
+          "title": "Price Drop on a Saved Property",
+          "text": "A 3-bedroom apartment in New Cairo has dropped in price from EGP 4,200,000 to EGP 3,950,000.",
+          "time": "1 hour ago"
+        },
+        "3": {
+          "title": "Viewing Appointment Confirmed",
+          "text": "Your viewing appointment for an apartment in Mohandessin is confirmed for Sunday, August 24 at 3:00 PM.",
+          "time": "5 hours ago"
+        },
+        "4": {
+          "title": "New Properties in Your Area",
+          "text": "5 properties have been added in Al Rehab District based on your preferences.",
+          "time": "Yesterday, 9:30 PM"
+        },
+        "5": {
+          "title": "Property Under Review",
+          "text": "Your listing for an apartment in Heliopolis is under review. It will be published within 24 hours.",
+          "time": "Sunday, 3:40 PM"
+        },
+        "6": {
+          "title": "Account Verification Completed",
+          "text": "Your documents have been reviewed and your identity has been successfully verified. Your account is now verified.",
+          "time": "Sunday, 6:40 PM"
+        }
+      }
+    },
+    "privacyPolicy": {
+      "bottomSection": {
+      "title1": "📋 Data We Collect",
+      "title2": "⚙️ How We Use Your Data",
+      "title3": "🤝 Data Sharing",
+      "title4": "🔒 Data Protection & Security",
+      "title5": "⚖️ Your Data Rights",
+      "title6": "🍪 Cookies",
+      "title7": "📅 Data Retention Period"
+    },
+      "dataRights": {
+      "title": "Exercise Your Data Rights",
+      "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
+      "downloadButton": "Request My Data",
+      "deleteButton": "Request Data Deletion",
+       "text": "To get in touch regarding the privacy policy :",
+      "email": "privacy@aqarroad.com"
+    }
+    }
   }
 }
