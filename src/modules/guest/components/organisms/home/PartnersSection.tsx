@@ -1,18 +1,21 @@
 
 import { Marquee } from "@/shared/components/grootstudio/marquee";
 import Image from "next/image";
-import { PartnersLogos } from "../../utils/PartnersLogos";
+import { PartnersLogos } from "../../../utils/PartnersLogos";
+import { getTranslations } from "next-intl/server";
 
-export default function PartnersSection() {
+export default async function PartnersSection() {
+    const t = await getTranslations("guest.home.partners");
+
     return (
         <section className="container py-10">
             <div className="flex flex-col gap-2 justify-center items-center text-center uppercase mb-8">
                 <h2 className="text-blue-dark font-bold text-2xl leading-9">
-                    المطورون المميزون
+                    {t("title")}
                 </h2>
 
                 <p className="text-gold-dark text-2xl leading-9">
-                    شركاء النجاح وأكبر المطورين العقاريين في جمهورية مصر العربية
+                    {t("description")}
                 </p>
             </div>
 
@@ -21,6 +24,7 @@ export default function PartnersSection() {
                     repeat={2}
                     pauseOnHover
                     className="[--duration:35s] [--gap:3rem]"
+                    dir="ltr"
                 >
                     {PartnersLogos.map((logo, index) => (
                         <div
