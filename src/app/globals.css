@@ -635,3 +635,27 @@
   animation: marquee var(--duration, 30s) linear infinite;
   will-change: transform;
 }
+
+/* Add to globals.css next to the other @utility tokens */
+
+/* ================= Privacy / legal pages ================= */
+@utility ds-bg-hero-badge {
+  background-color: var(--color-hero-badge-bg);
+}
+@utility ds-bg-chip {
+  background-color: var(--color-chip-bg);
+}
+@utility ds-border-chip {
+  border-color: var(--color-chip-border);
+}
+@utility ds-bg-commitment {
+  background-color: var(--color-commitment-bg);
+}
+
+/* Reuse the existing palette value --gold-normal-active (#948552) */
+@utility ds-text-gold-active {
+  color: var(--gold-normal-active);
+}
+@utility ds-border-gold-active {
+  border-color: var(--gold-normal-active);
+}
