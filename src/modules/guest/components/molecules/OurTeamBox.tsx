@@ -17,7 +17,7 @@ interface props {
 export default function OurTeamBox({src,alt,title,text,className}:props) {
   return (
     <div className={cn("flex flex-col ds-rounded-xl w-full  overflow-hidden  ",className)}>
-        <Images src={src} alt={alt}   />
+        <Images src={src} alt={alt} className="w-full h-auto "  />
         <div className="ds-bg py-5 md:py-6 lg:py-8">
             <Title variant="secondary" className="ds-font-bold" size="sm">{title}</Title>
             <Text className="font-semibold mt-1">{text}</Text>

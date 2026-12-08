@@ -1,5 +1,5 @@
 import AboutContact from "@/modules/guest/components/organisms/AboutContact";
-import AboutHero from "@/modules/guest/components/organisms/AboutHero";
+import AboutHero from "@/modules/guest/components/organisms/about/AboutHero";
 import OurTeam from "@/modules/guest/components/organisms/OurTeam";
 import FeaturesSection from "@/modules/guest/components/organisms/FeaturesSection";
 
