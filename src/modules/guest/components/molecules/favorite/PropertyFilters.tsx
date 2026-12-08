@@ -21,7 +21,7 @@ function PropertyFilters({
     { value: "office", label: "offices" },
   ] as const;
 
-  const t = useTranslations("Favorites.PropertyFilters");
+  const t = useTranslations("user.favorites.property-filters");
 
   return (
     <div className="flex flex-col md:flex-row justify-between items-center">

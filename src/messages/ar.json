@@ -246,10 +246,9 @@
         "text": "للتواصل بشأن سياسة الخصوصية :",
         "email": "privacy@aqarroad.com"
       }
-    }
-  },
-  "Favorites":{
-    "PropertyFilters":{
+    },
+  "favorites":{
+    "property-filters":{
       "all": "الكل",
 		  "apartments": "شقق",
 		  "villas": "فلل",
@@ -257,8 +256,9 @@
 		  "resultsCount": " من نتائج البحث"
 		
     },
-		  "EmptyProperties": {
+		  "empty-properties": {
 		  "title": "لا توجد نتائج"
 		}
+  }
   }}
 }

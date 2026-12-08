@@ -78,7 +78,7 @@
             "name": "Ahmed El Sharkawy",
             "role": "Chief Executive Officer"
           }
-      }
+      },
       "partners": {
         "title": "Our Partners",
         "description": "Our success partners and the largest real estate developers in the Republic of Egypt"
@@ -226,7 +226,7 @@
           "time": "Sunday, 6:40 PM"
         }
       },
-  "privacyPolicy": {
+   "privacyPolicy": {
     "bottomSection": {
       "title1": "📋 Data We Collect",
       "title2": "⚙️ How We Use Your Data",
@@ -243,18 +243,19 @@
       "deleteButton": "Request Data Deletion",
       "text": "To get in touch regarding the privacy policy :",
       "email": "privacy@aqarroad.com"
-    }
-  },
-  "Favorites":{
-    "PropertyFilters":{
+    },
+   "favorites":{
+    "property-filters":{
       "all": "all",
       "apartments": "apartments",
       "villas": "villas",
       "offices": "offices",
       "resultsCount": "resultsCount"
     },
-	  "EmptyProperties": {
+	  "empty-properties": {
 		  "title": "No results found"
 		}
-  }}
+   }
+  }
+}
 }}}
