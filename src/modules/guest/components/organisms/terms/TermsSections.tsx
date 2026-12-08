@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { TermsSectionsData } from "@/modules/guest/utils/TermsSectionsData";
+import { TermsSectionsData } from "@/modules/guest/utils/data";
 import TermsSectionCard from "@/modules/guest/components/molecules/terms/TermsSectionCard";
 import { cn } from "@/lib/utils";
 
