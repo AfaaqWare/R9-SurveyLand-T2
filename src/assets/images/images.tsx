@@ -28,14 +28,15 @@ import partner9 from "@/assets/images/partners/partner9.png"
 import partner10 from "@/assets/images/partners/partner10.png"
 // Home page
 import HeroBackground from "../images/hero-background.jpg";
-import mapSectionImage from '@/assets/images/map-section.jpg'
+import mapSectionImage from "@/assets/images/map-section.jpg";
 import ahmed from "@/assets/images/ahmed.png";
 // Testimonials
 import abdullah from "@/assets/images/abdullah.png";
 import azza from "@/assets/images/azza.png";
 import aboutHero from "@/assets/images/about-hero.jpg";
+import favairte1 from "@/assets/images/favairte1.png";
 
-export{
+export {
   team1,
   team2,
   team3,
@@ -64,4 +65,5 @@ export{
   aboutHero,
   footerIcon,
   navIcon,
-}
+  favairte1,
+};

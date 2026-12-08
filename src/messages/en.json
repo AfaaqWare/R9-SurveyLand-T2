@@ -261,9 +261,21 @@
       "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
       "downloadButton": "Request My Data",
       "deleteButton": "Request Data Deletion",
-       "text": "To get in touch regarding the privacy policy :",
+      "text": "To get in touch regarding the privacy policy :",
       "email": "privacy@aqarroad.com"
     }
+    },
+    "favorites": {
+      "property-filters": {
+      "all": "all",
+      "apartments": "apartments",
+      "villas": "villas",
+      "offices": "offices",
+      "resultsCount": "resultsCount"
+      },
+      "empty-properties": {
+        "title": "No results found"
+      }
     }
   }
 }
