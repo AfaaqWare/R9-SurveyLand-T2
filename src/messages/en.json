@@ -214,6 +214,25 @@
       }
     },
     "about": {
+      "features": {
+        "technology": {
+          "title": "Technology and Innovation",
+          "description": "We use the latest AI tools and interactive maps to create an exceptional property search experience."
+        },
+        "reach": {
+          "title": "Wide Reach",
+          "description": "We cover every governorate in Egypt and are working to expand across the Arab region."
+        },
+        "accuracy": {
+          "title": "Accuracy and Transparency",
+          "description": "We believe every real estate transaction deserves accurate information and clear expectations."
+        },
+        "trust": {
+          "title": "Trust and Security",
+          "description": "We verify properties and owners to provide our users with a safer experience."
+        },
+        "imageAlt": "Residential buildings"
+      },
       "hero": {
         "title1": "Reshaping the",
         "title2": "real estate search experience in Egypt",
@@ -252,7 +271,33 @@
     "commitmentTitle": "Our Commitment to Your Privacy",
     "commitmentText": "Your privacy is not just a legal obligation for us — it is a core principle in how we work. We do not sell your data or share it except in the cases explicitly stated in this policy."
   },
-  "user":{
+  "privacyPolicy": {
+    "bottomSection": {
+      "title1": "📋 Data We Collect",
+      "title2": "⚙️ How We Use Your Data",
+      "title3": "🤝 Data Sharing",
+      "title4": "🔒 Data Protection & Security",
+      "title5": "⚖️ Your Data Rights",
+      "title6": "🍪 Cookies",
+      "title7": "📅 Data Retention Period",
+      "description1": "The information we collect may include your name, email address, phone number, and property preferences, such as property type, area, and budget.",
+      "description2": "We use your information to manage your account, tailor property suggestions, and help you follow up on inquiries and viewing appointments.",
+      "description3": "We may share the contact details needed with agents or developers whose properties you ask about, and with service providers that help us run the platform.",
+      "description4": "We use reasonable safeguards to limit unauthorized access to your information and restrict access to people who need it to provide the service.",
+      "description5": "You can ask to access, correct, or delete your information, and you can contact us with questions about how it is used.",
+      "description6": "We may use cookies to remember your preferences, improve browsing, and measure how the platform performs.",
+      "description7": "We keep information for as long as needed to provide our services and meet operational obligations, then delete it or remove identifying details where possible."
+    },
+    "dataRights": {
+      "title": "Exercise Your Data Rights",
+      "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
+      "downloadButton": "Request My Data",
+      "deleteButton": "Request Data Deletion",
+      "text": "To get in touch regarding the privacy policy :",
+      "email": "privacy@aqarroad.com"
+    }
+  },
+  "user": {
     "notifications": {
       "tabs": {
         "messages": "Messages",
@@ -292,32 +337,13 @@
         }
       }
     },
-    "privacyPolicy": {
-      "bottomSection": {
-      "title1": "📋 Data We Collect",
-      "title2": "⚙️ How We Use Your Data",
-      "title3": "🤝 Data Sharing",
-      "title4": "🔒 Data Protection & Security",
-      "title5": "⚖️ Your Data Rights",
-      "title6": "🍪 Cookies",
-      "title7": "📅 Data Retention Period"
-    },
-      "dataRights": {
-      "title": "Exercise Your Data Rights",
-      "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
-      "downloadButton": "Request My Data",
-      "deleteButton": "Request Data Deletion",
-      "text": "To get in touch regarding the privacy policy :",
-      "email": "privacy@aqarroad.com"
-    }
-    },
     "favorites": {
       "property-filters": {
-      "all": "all",
-      "apartments": "apartments",
-      "villas": "villas",
-      "offices": "offices",
-      "resultsCount": "resultsCount"
+        "all": "all",
+        "apartments": "apartments",
+        "villas": "villas",
+        "offices": "offices",
+        "resultsCount": "resultsCount"
       },
       "empty-properties": {
         "title": "No results found"

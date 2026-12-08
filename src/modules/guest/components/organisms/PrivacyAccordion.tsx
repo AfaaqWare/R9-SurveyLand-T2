@@ -9,26 +9,27 @@ function PrivacyAccordion() {
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  const titles = [
-    t("title1"),
-    t("title2"),
-    t("title3"),
-    t("title4"),
-    t("title5"),
-    t("title6"),
-    t("title7"),
+  const sections = [
+    { title: t("title1"), description: t("description1") },
+    { title: t("title2"), description: t("description2") },
+    { title: t("title3"), description: t("description3") },
+    { title: t("title4"), description: t("description4") },
+    { title: t("title5"), description: t("description5") },
+    { title: t("title6"), description: t("description6") },
+    { title: t("title7"), description: t("description7") },
   ];
   return (
     <div className="container space-y-5">
-      {titles.map((title, index) => {
+      {sections.map(({ title, description }, index) => {
         return (
           <PrivacyAccordionItem
-            children="لا يوجد"
             key={index}
             text={title}
             isOpen={openIndex === index}
             onToggle={() => setOpenIndex(openIndex === index ? null : index)}
-          />
+          >
+            {description}
+          </PrivacyAccordionItem>
         );
       })}
     </div>
