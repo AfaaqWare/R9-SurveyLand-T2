@@ -194,6 +194,12 @@
     --color-stats-gray: #454d56;
     --color-stats-gray-bg: #f4f5f7;
 
+/* Privacy / legal pages (no match in the palette) */
+--color-hero-badge-bg: #353329;
+--color-chip-bg: #f4efe6;
+--color-chip-border: #e4d6a8;
+--color-commitment-bg: #f1efea;
+
     /* Border Radius */
     --border-width-sm: 1px;
     --border-width-md: 2px;

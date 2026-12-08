@@ -78,6 +78,7 @@
             "name": "Ahmed El Sharkawy",
             "role": "Chief Executive Officer"
           }
+        }
       },
       "partners": {
         "title": "Our Partners",
@@ -187,6 +188,24 @@
       }
     }
   },
+
+  "privacy": {
+    "heroAlt": "Legal document",
+    "heroBadge": "Legal Document",
+    "heroTitle": "Privacy Policy",
+    "heroDescription": "We are committed to protecting your privacy and personal data. Learn how your information is collected, used and protected.",
+    "lastUpdated": "Last updated: January 2026",
+    "contentsTitle": "Document Contents",
+    "dataCollection": "Data We Collect",
+    "dataUsage": "How We Use Your Data",
+    "dataSharing": "Data Sharing",
+    "security": "Data Protection & Security",
+    "userRights": "Your Data Rights",
+    "cookies": "Cookies",
+    "retention": "Data Retention Period",
+    "commitmentTitle": "Our Commitment to Your Privacy",
+    "commitmentText": "Your privacy is not just a legal obligation for us — it is a core principle in how we work. We do not sell your data or share it except in the cases explicitly stated in this policy."
+  },
   "user":{
     "notifications": {
       "tabs": {
@@ -225,9 +244,10 @@
           "text": "Your documents have been reviewed and your identity has been successfully verified. Your account is now verified.",
           "time": "Sunday, 6:40 PM"
         }
-      },
-   "privacyPolicy": {
-    "bottomSection": {
+      }
+    },
+    "privacyPolicy": {
+      "bottomSection": {
       "title1": "📋 Data We Collect",
       "title2": "⚙️ How We Use Your Data",
       "title3": "🤝 Data Sharing",
@@ -236,26 +256,26 @@
       "title6": "🍪 Cookies",
       "title7": "📅 Data Retention Period"
     },
-    "dataRights": {
+      "dataRights": {
       "title": "Exercise Your Data Rights",
       "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
       "downloadButton": "Request My Data",
       "deleteButton": "Request Data Deletion",
       "text": "To get in touch regarding the privacy policy :",
       "email": "privacy@aqarroad.com"
+    }
     },
-   "favorites":{
-    "property-filters":{
+    "favorites": {
+      "property-filters": {
       "all": "all",
       "apartments": "apartments",
       "villas": "villas",
       "offices": "offices",
       "resultsCount": "resultsCount"
-    },
-	  "empty-properties": {
-		  "title": "No results found"
-		}
-   }
+      },
+      "empty-properties": {
+        "title": "No results found"
+      }
+    }
   }
 }
-}}}
