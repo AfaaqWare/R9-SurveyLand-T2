@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import PrivacyAccordionItem from "../molecules/PrivacyAccordionItem";
+import PrivacyAccordionItem from "../../molecules/privacy/PrivacyAccordionItem";
 import { useTranslations } from "next-intl";
 
 function PrivacyAccordion() {

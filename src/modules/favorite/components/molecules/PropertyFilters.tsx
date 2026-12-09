@@ -1,7 +1,7 @@
 import Text from "@/shared/components/atoms/Text";
 import { Button } from "@/shared/components/ui/button";
 import { useTranslations } from "next-intl";
-import type { PropertyFilterType } from "../../../types/property.types";
+import type { PropertyFilterType } from "@/modules/favorite/types/property.types";
 
 interface Props {
   selectedFilter: PropertyFilterType;

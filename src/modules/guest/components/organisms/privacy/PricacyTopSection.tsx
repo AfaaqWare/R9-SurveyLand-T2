@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
-import PrivacyDetails from "../molecules/PrivacyDetails";
-import PrivacyCommitment from "../molecules/PrivacyCommitment";
+import PrivacyDetails from "../../molecules/privacy/PrivacyDetails";
+import PrivacyCommitment from "../../molecules/privacy/PrivacyCommitment";
 
 export default function PrivacyTopSection() {
   const t = useTranslations("privacy");

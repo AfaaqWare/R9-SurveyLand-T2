@@ -1,7 +1,7 @@
-import PrivacyTopSection from '@/modules/guest/components/organisms/PricacyTopSection'
-import PrivacyHero from '@/modules/guest/components/organisms/PrivacysHero'
-import DataRights from '@/modules/guest/components/organisms/DataRights'
-import PrivacyAccordion from '@/modules/guest/components/organisms/PrivacyAccordion'
+import PrivacyTopSection from '@/modules/guest/components/organisms/privacy/PricacyTopSection'
+import PrivacyHero from '@/modules/guest/components/organisms/privacy/PrivacysHero'
+import DataRights from '@/modules/guest/components/organisms/privacy/DataRights'
+import PrivacyAccordion from '@/modules/guest/components/organisms/privacy/PrivacyAccordion'
 
 export default function Privacy() {
   return (

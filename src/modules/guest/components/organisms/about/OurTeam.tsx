@@ -2,8 +2,8 @@
 
 import Text from "@/shared/components/atoms/Text";
 import Title from "@/shared/components/atoms/Title";
-import OurTeamBox from "../molecules/OurTeamBox";
-import { teambox } from "../../utils/OyrTeamData";
+import OurTeamBox from "../../molecules/about/OurTeamBox";
+import { teambox } from "@/modules/guest/utils/OyrTeamData";
 import { useTranslations } from "next-intl";
 
 

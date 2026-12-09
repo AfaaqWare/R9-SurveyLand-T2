@@ -1,5 +1,5 @@
-import PropertyCard from "../../molecules/favorite/PropertyCard";
-import { Property } from "@/modules/guest/types/property.types";
+import PropertyCard from "../molecules/PropertyCard";
+import { Property } from "@/modules/favorite/types/property.types";
 import Emptystatefavoite from "./Emptystatefavoite";
 
 interface Props {
