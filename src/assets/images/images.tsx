@@ -35,7 +35,10 @@ import abdullah from "@/assets/images/abdullah.png";
 import azza from "@/assets/images/azza.png";
 import aboutHero from "@/assets/images/about-hero.jpg";
 import favairte1 from "@/assets/images/favairte1.png";
+import projectCard from "@/assets/images/project.jpg";
 
+// Projects page
+import projectHero from "@/assets/images/Projects-Hero.jpg";
 export {
   team1,
   team2,
@@ -66,4 +69,6 @@ export {
   footerIcon,
   navIcon,
   favairte1,
+  projectHero,
+  projectCard,
 };
