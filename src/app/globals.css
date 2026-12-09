@@ -89,6 +89,9 @@
   .ds-bg-primary-300 {
     background-color: var(--color-primary-300);
   }
+  .ds-bg-main {
+    background-color: var(--gold-light);
+  }
 }
 /* ========== Custom utilities ========== */
 /* Defined with `@utility` (not `@layer utilities`) so Tailwind IntelliSense
@@ -208,6 +211,10 @@
   .ds-bg-stats-gray-soft {
     background-color: var(--color-stats-gray-bg);
   }
+  .ds-bg-icon{
+    background-color: var(--blue-light-hover);
+  }
+
 
   /* ================= Survey status ================= */
   .ds-bg-status-draft {
@@ -269,6 +276,9 @@
 
   .ds-text-role {
     color: var(--color-role);
+  }
+  .ds-text-primary-500{
+    color:var(--color-text-primary-500)
   }
 /* ================= Status ================= */
 @utility ds-bg-success {
@@ -409,6 +419,7 @@
   .ds-border-error {
     border-color: var(--color-error);
   }
+  
 
   /* ================= Borders ================= */
 
@@ -623,4 +634,28 @@
 .animate-marquee {
   animation: marquee var(--duration, 30s) linear infinite;
   will-change: transform;
+}
+
+/* Add to globals.css next to the other @utility tokens */
+
+/* ================= Privacy / legal pages ================= */
+@utility ds-bg-hero-badge {
+  background-color: var(--color-hero-badge-bg);
+}
+@utility ds-bg-chip {
+  background-color: var(--color-chip-bg);
+}
+@utility ds-border-chip {
+  border-color: var(--color-chip-border);
+}
+@utility ds-bg-commitment {
+  background-color: var(--color-commitment-bg);
+}
+
+/* Reuse the existing palette value --gold-normal-active (#948552) */
+@utility ds-text-gold-active {
+  color: var(--gold-normal-active);
+}
+@utility ds-border-gold-active {
+  border-color: var(--gold-normal-active);
 }

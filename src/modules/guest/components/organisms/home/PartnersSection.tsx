@@ -1,5 +1,5 @@
 
-import { Marquee } from "@/shared/components/grootstudio/marquee";
+import { Marquee } from "@/shared/components/ui/marquee";
 import Image from "next/image";
 import { PartnersLogos } from "../../../utils/PartnersLogos";
 import { getTranslations } from "next-intl/server";
