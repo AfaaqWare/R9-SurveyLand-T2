@@ -17,6 +17,7 @@ export default function ProjectsCardSection() {
             areaSize: 150,
             status: "Available"
         },
+        
         {
             id: "2",
             primaryImage: projectCard.src,
