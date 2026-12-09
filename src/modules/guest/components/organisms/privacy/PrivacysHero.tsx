@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import PageHero from "./PageHero";
+import PageHero from "../PageHero";
 
 type Props = {
   namespace: "privacy" | "terms";
