@@ -6,24 +6,28 @@ export default function ProjectsCardSection() {
     // Test Data
     const initData: ProjectCardProps[] = [
         {
-            imageUrl: projectCard.src,
+            id: "2",
+            primaryImage: projectCard.src,
             title: "فيلا مودرن في التجمع الخامس",
             location: "القاهرة، حي النرجس",
-            price: "28,450,000 ج.م",
-            roomsNumber: 3,
-            bathroomsNumber: 2,
-            space: 150,
-            isUnderConstruction: true
+            price: 28450000,
+            currency: "ج.م",
+            bedroomsCount: 3,
+            bathroomsCount: 2,
+            areaSize: 150,
+            status: "Available"
         },
         {
-            imageUrl: projectCard.src,
+            id: "2",
+            primaryImage: projectCard.src,
             title: "فيلا مودرن في التجمع الخامس",
             location: "القاهرة، حي النرجس",
-            price: "28,450,000 ج.م",
-            roomsNumber: 3,
-            bathroomsNumber: 2,
-            space: 150,
-            isUnderConstruction: false
+            price: 28450000,
+            currency: "ج.م",
+            bedroomsCount: 3,
+            bathroomsCount: 2,
+            areaSize: 150,
+            status: "Available"
         },
     ]
     return (

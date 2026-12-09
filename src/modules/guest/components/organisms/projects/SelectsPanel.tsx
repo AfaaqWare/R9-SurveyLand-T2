@@ -59,7 +59,7 @@ export function SelectsPanel() {
                                 onChange={(v) => setFieldValue("projectStatus", v)}
                                 options={[{ value: "all", label: t("all") }]}
                             />
-                            <Button type="submit" className="mt-8 rounded-sm py-5  text-white text-md font-bold bg-primary ">
+                            <Button type="submit" className="mt-8 rounded-md py-5  text-white text-md font-bold bg-primary ">
                                 {t("search")}
                             </Button>
                         </div>

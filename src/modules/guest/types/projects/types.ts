@@ -26,14 +26,16 @@ export interface FormValues {
     projectStatus: string;
 }
 
-export type ProjectCardProps ={
-        imageUrl: string
-        price: string
-        title: string
-        location: string
-        roomsNumber: number
-        bathroomsNumber: number
-        space: number
-        isUnderConstruction: boolean
-    }
+export type ProjectCardProps = {
+    id: string
+    primaryImage: string
+    price: number
+    currency: string
+    title: string
+    location: string
+    bathroomsCount: number
+    bedroomsCount: number
+    areaSize: number
+    status: string
+}
 
