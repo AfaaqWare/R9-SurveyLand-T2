@@ -35,6 +35,9 @@ import abdullah from "@/assets/images/abdullah.png";
 import azza from "@/assets/images/azza.png";
 import aboutHero from "@/assets/images/about-hero.jpg";
 import favairte1 from "@/assets/images/favairte1.png";
+// Contact us Page
+import contactHero from "./Rectangle 4210.png";
+import contactMap from "./Rectangle 4212.png";
 
 export {
   team1,
@@ -66,4 +69,6 @@ export {
   footerIcon,
   navIcon,
   favairte1,
+  contactHero,
+  contactMap, 
 };
