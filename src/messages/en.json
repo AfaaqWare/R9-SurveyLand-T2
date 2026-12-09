@@ -270,7 +270,7 @@
         "namePlaceholder": "Mohamed Ahmed",
         "phonePlaceholder": "01xxxxxxxxx",
         "emailPlaceholder": "email@example.com",
-        "submit": "Publish Ad",
+        "submit": "Send Message",
         "sending": "Sending...",
         "success": "Your message has been sent successfully.",
         "error": "Something went wrong. Please try again.",

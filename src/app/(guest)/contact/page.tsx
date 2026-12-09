@@ -1,6 +1,6 @@
-import ContactUsForm from "@/modules/guest/components/organisms/ContactUsForm";
-import ContactUsInfo from "@/modules/guest/components/organisms/ContactUsInfo";
-import ContactUsLocation from "@/modules/guest/components/organisms/ContactUsLocation";
+import ContactUsForm from "@/modules/guest/components/organisms/contact/ContactUsForm";
+import ContactUsInfo from "@/modules/guest/components/organisms/contact/ContactUsInfo";
+import ContactUsLocation from "@/modules/guest/components/organisms/contact/ContactUsLocation";
 import Image from "next/image";
 import heroImage from "@/assets/images/Rectangle 4210.png";
 import { getTranslations } from "next-intl/server";

@@ -6,70 +6,29 @@ import {
   useState,
   type FormEvent,
 } from "react";
-import emailjs from "@emailjs/browser";
 import { useLocale, useTranslations } from "next-intl";
 import { Input } from "@/shared/components/ui/input";
 import { Textarea } from "@/shared/components/ui/textarea";
 import { Button } from "@/shared/components/ui/button";
+import {
+  MESSAGE_TYPES,
+  type EmailParams,
+  type MessageType,
+  type Status,
+} from "@/modules/guest/types/contactTypes";
+import {
+  createId,
+  isNetworkError,
+  readQueue,
+  sendEmail,
+  writeQueue,
+} from "@/modules/guest/utils/contact-us";
 
-const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ?? "";
-const TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ?? "";
-const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "";
-const QUEUE_KEY = "contact-form-queue";
 const fieldClass =
   "h-[42px] w-full rounded-xl border border-border bg-(--gold-light-hover) px-4 text-sm text-foreground shadow-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring";
 
 const labelClass = "block text-start text-base font-bold text-blue-dark";
 
-const MESSAGE_TYPES = [
-  "suggestion",
-  "advertisement",
-  "technicalIssue",
-  "generalInquiry",
-  "partnership",
-  "complaint",
-] as const;
-
-type MessageType = (typeof MESSAGE_TYPES)[number];
-type Status = "idle" | "sending" | "success" | "queued" | "error";
-type EmailParams = Record<string, string>;
-type QueuedMessage = { id: string; params: EmailParams };
-
-function readQueue(): QueuedMessage[] {
-  try {
-    return JSON.parse(localStorage.getItem(QUEUE_KEY) ?? "[]");
-  } catch {
-    return [];
-  }
-}
-
-function writeQueue(items: QueuedMessage[]) {
-  localStorage.setItem(QUEUE_KEY, JSON.stringify(items));
-}
-
-function createId() {
-  if (typeof crypto !== "undefined" && "randomUUID" in crypto) {
-    return crypto.randomUUID();
-  }
-  return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
-}
-
-function isNetworkError(error: unknown) {
-  if (typeof navigator !== "undefined" && !navigator.onLine) return true;
-  if (error instanceof TypeError) return true;
-  return (
-    typeof error === "object" &&
-    error !== null &&
-    "status" in error &&
-    (error as { status: number }).status === 0
-  );
-}
-
-function sendEmail(params: EmailParams) {
-  return emailjs.send(SERVICE_ID, TEMPLATE_ID, params, {
-    publicKey: PUBLIC_KEY,
-  });
-}
 export default function ContactUsForm() {
   const t = useTranslations("guest.contact.form");
   const locale = useLocale();
@@ -92,7 +51,6 @@ export default function ContactUsForm() {
         } catch {
           break;
         }
-        // Re-read before writing so messages queued during this send are kept.
         writeQueue(readQueue().filter((item) => item.id !== current.id));
         sent += 1;
         next = readQueue();
@@ -142,7 +100,11 @@ export default function ContactUsForm() {
       flushQueue();
     } catch (error) {
       if (isNetworkError(error)) {
-        writeQueue([...readQueue(), { id: createId(), params }]);
+        writeQueue([...readQueue(), {
+          id: createId(), params,
+          attempts: 0,
+          createdAt: 0
+        }]);
         form.reset();
         setStatus("queued");
       } else {
@@ -158,7 +120,7 @@ export default function ContactUsForm() {
       className="bg-(--gold-light) px-4 py-16 md:px-6"
       dir={locale === "ar" ? "rtl" : "ltr"}
     >
-      <div className="mx-auto w-full max-w-211">
+      <div className="mx-auto w-full max-w-211 lg:max-w-225">
         <h2 className="mb-5 text-start font-extrabold text-blue-dark">
           {t("title")}
         </h2>
@@ -215,7 +177,7 @@ export default function ContactUsForm() {
 
             {/* Mobile: 2-column grid so every chip is visible without scrolling.
                 sm and up: centered wrapping row. */}
-            <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:justify-center sm:gap-6">
+            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:flex lg:flex-wrap lg:justify-center lg:gap-4">
               {MESSAGE_TYPES.map((type) => (
                 <label key={type} className="cursor-pointer">
                   <input
@@ -225,7 +187,7 @@ export default function ContactUsForm() {
                     defaultChecked={type === "suggestion"}
                     className="peer sr-only"
                   />
-                  <span className="flex h-9 w-full items-center justify-center rounded-full border border-border bg-bg-gold px-4 text-sm whitespace-nowrap text-foreground transition-colors peer-checked:border-gold peer-checked:font-bold peer-checked:text-blue-dark peer-focus-visible:ring-2 peer-focus-visible:ring-ring sm:w-auto sm:min-w-22 sm:px-6">
+                  <span className="flex min-h-11 w-full items-center justify-center rounded-full border border-border bg-bg-gold px-3 py-2 text-center text-sm leading-tight text-foreground transition-colors peer-checked:border-gold peer-checked:font-bold peer-checked:text-blue-dark peer-focus-visible:ring-2 peer-focus-visible:ring-ring lg:h-9 lg:min-h-0 lg:w-auto lg:px-4 lg:py-0 lg:whitespace-nowrap">
                     {t(type)}
                   </span>
                 </label>
@@ -250,7 +212,7 @@ export default function ContactUsForm() {
             <Button
               type="submit"
               disabled={isSending}
-              className="h-12 w-63 max-w-full rounded-xl border-0 bg-(--blue-light-hover) text-base font-bold text-foreground shadow-none hover:bg-(--blue-light-hover) disabled:opacity-60"
+              className="h-12 w-63 max-w-full rounded-xl border-0 bg-blue-light hover:bg-bg-blue-light-hover text-base font-bold text-foreground shadow-none disabled:opacity-60"
             >
               {isSending ? t("sending") : t("submit")}
             </Button>
