@@ -1,31 +1,9 @@
 import React from "react";
-import { path1, path2, path3 } from "@/assets/images/images";
-import PathCard, { PathItem } from "../../molecules/home/PathCard";
+import PathCard from "../../molecules/home/PathCard";
+import { pathData } from "@/modules/guest/utils/userPathData";
 
 export default function UserPath() {
-  let pathData: PathItem[] = [
-    {
-      id: 1,
-      title: "اختيار العقار المناسب",
-      description:
-        "تصفح وتصفية أفضل الخيارات المتاحة لتعثر على العقار الذي يلبي احتياجاتك بدقة.",
-      icon: path1,
-    },
-    {
-      id: 2,
-      title: "المعاينة والتواصل  مباشرة",
-      description:
-        "جدولة المواعيد لمعاينة العقار على الطبيعة والتواصل المباشر مع المالك لإتمام الاتفاق.",
-      icon: path2,
-    },
-    {
-      id: 3,
-      title: "مراجعة الأوراق وتوقيع العقود",
-      description:
-        "فحص قانوني شامل للمستندات والوثائق الرسمية لضمان سلامة وإتمام عملية الشراء.",
-      icon: path3,
-    },
-  ];
+  
 
   return (
     <>
