@@ -1,5 +1,5 @@
 "use client";
-import { Property } from "@/modules/guest/types/property.types";
+import { Property } from "@/modules/favorite/types/property.types";
 import Text from "@/shared/components/atoms/Text";
 import { Bath, MapPin, BedDouble, Ruler, HeartIcon } from "lucide-react";
 import Image from "next/image";

@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 
-import { mockProperties } from "@/modules/guest/utils/mockProperties";
-import { PropertyFilterType } from "@/modules/guest/types/property.types";
-import PropertyFilters from "@/modules/guest/components/molecules/favorite/PropertyFilters";
-import PropertiesGrid from "@/modules/guest/components/organisms/favorite/PropertiesGrid";
+import { mockProperties } from "@/modules/favorite/utils/mockProperties";
+import { PropertyFilterType } from "@/modules/favorite/types/property.types";
+import PropertyFilters from "@/modules/favorite/components/molecules/PropertyFilters";
+import PropertiesGrid from "@/modules/favorite/components/organisms/PropertiesGrid";
 
 function FavoritesPage() {
   const [selectedFilter, setSelectedFilter] =
