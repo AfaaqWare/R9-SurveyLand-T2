@@ -30,11 +30,15 @@
     "about": "About Us",
     "appointments": "Book an Appointment",
     "login": "Log In",
-    "addProperty": "Add Property"
+    "addProperty": "Add Property",
+    "logout": "Log Out"
+  },
+  "socialLogin": {
+    "signUpWith": "Sign up with {provider}"
   },
   "footer": {
-    "logoAlt": "Aqar Road logo",
-    "brandName": "Aqar Road",
+    "logoAlt": "Aqaar Road logo",
+    "brandName": "Aqaar Road",
     "description": "The most trusted real estate platform in Egypt and the Middle East, offering integrated residential and investment solutions with a modern technical touch.",
     "quickLinks": "Quick Links",
     "about": "About Us",
@@ -315,7 +319,9 @@
     "cookies": "Cookies",
     "retention": "Data Retention Period",
     "commitmentTitle": "Our Commitment to Your Privacy",
-    "commitmentText": "Your privacy is not just a legal obligation for us — it is a core principle in how we work. We do not sell your data or share it except in the cases explicitly stated in this policy.",
+    "commitmentText": "Your privacy is not just a legal obligation for us — it is a core principle in how we work. We do not sell your data or share it except in the cases explicitly stated in this policy."
+  },
+  "privacyPolicy": {
     "bottomSection": {
       "title1": "📋 Data We Collect",
       "title2": "⚙️ How We Use Your Data",
@@ -337,7 +343,7 @@
       "description": "You can request a copy of your personal data or ask us to delete it at any time. We respect your privacy and are committed to protecting your information.",
       "downloadButton": "Request My Data",
       "deleteButton": "Request Data Deletion",
-      "text": "To get in touch regarding the privacy policy:",
+      "text": "To get in touch regarding the privacy policy :",
       "email": "privacy@aqarroad.com"
     }
   },
@@ -387,7 +393,7 @@
         "apartments": "apartments",
         "villas": "villas",
         "offices": "offices",
-        "resultsCount": "{count} results"
+        "resultsCount": "resultsCount"
       },
       "empty-properties": {
         "title": "No results found"

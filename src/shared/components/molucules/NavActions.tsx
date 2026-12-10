@@ -1,6 +1,7 @@
 import { Plus } from "lucide-react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import AuthButton from "./AuthButton";
 
 type Props = {
   className?: string;
@@ -12,10 +13,7 @@ export default function NavActions({ className = "", onLinkClick }: Props) {
 
   return (
     <div className={className}>
-      <Link href="/login" onClick={onLinkClick} className="font-medium">
-        {t("login")}
-      </Link>
-
+<AuthButton className=" font-medium text-base hover:text-gold" loginHref="/login"/>
       <Link
         href="/properties/add"
         onClick={onLinkClick}
