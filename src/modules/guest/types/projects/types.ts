@@ -1,21 +1,22 @@
+import { UseFormRegisterReturn } from "react-hook-form";
 
 export type Option = { value: string; label: string };
 
 export interface FilterSelectProps {
     value: string;
-    onChange: (value: string) => void;
     placeholder: string;
     options: Option[];
     name: string;
+    registration?: UseFormRegisterReturn;
 }
 
 export interface FilterFieldProps {
     label: string;
     name: string;
     value: string;
-    onChange: (value: string) => void;
     placeholder: string;
-    options: { value: string; label: string }[];
+    options: { value: string; label: string }[]; 
+    registration?: UseFormRegisterReturn;
 }
 
 

@@ -1,5 +1,4 @@
 import { ProjectCardProps } from "@/modules/guest/types/projects/types";
-import { Button } from "@/shared/components/ui/button";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { MapPin } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -51,7 +50,7 @@ export default async function ProjectCard({ project }: { project: ProjectCardPro
 
                         <span>{project.areaSize} {t('m2')}</span>
                     </div>
-                    
+
                 </div>
 
                 <Link href={`/projects/${project.id}`} className="rounded-md bg-blue py-3  text-[18px] text-center font-bold text-blue-light hover:bg-blue-dark-hover duration-300 outline outline-[#C4C6CF]">
