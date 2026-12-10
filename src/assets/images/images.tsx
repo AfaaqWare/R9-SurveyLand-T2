@@ -38,6 +38,9 @@ import path1 from '@/assets/images/UserPath/path1.png'
 import path2 from '@/assets/images/UserPath/path2.png'
 import path3 from '@/assets/images/UserPath/path3.png'
 import favairte1 from "@/assets/images/favairte1.png";
+// Contact us Page
+import contactHero from "./Rectangle 4210.png";
+import contactMap from "./Rectangle 4212.png";
 
 export {
   team1,
@@ -72,4 +75,6 @@ export {
   path2,
   path3,
   favairte1,
+  contactHero,
+  contactMap, 
 };
