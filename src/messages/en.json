@@ -343,7 +343,9 @@
         "apartments": "apartments",
         "villas": "villas",
         "offices": "offices",
-        "resultsCount": "resultsCount"
+        "resultsCount": "resultsCount",
+        "loading": "Loading favorite properties...",
+        "error": "An error occurred while loading favorite properties"
       },
       "empty-properties": {
         "title": "No results found"
